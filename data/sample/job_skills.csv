@@ -1,0 +1,1205 @@
+job_id,skill
+14,Generative Ai
+14,Artificial Intelligence
+14,Python
+14,SQL
+14,Data Science
+14,Data
+14,Intelligence
+14,Science
+20,Kubernetes
+20,Scikit-Learn
+20,Artificial Intelligence
+20,jQuery
+20,SQL
+20,React.Js
+20,Tensorflow
+220,Generative Ai
+220,Retrieval Augmented Generation
+220,Python
+220,Langgraph
+220,Langchain
+220,Artificial Intelligence
+220,Gen
+220,Generation
+276,Marketing Analytics
+276,GCP
+276,Time Series Analysis
+276,Cloud
+276,Programming
+276,HTML
+276,Business solutions
+291,Cloud
+291,Open source
+291,AWS
+291,SQL
+291,Python
+353,Consulting
+353,Machine Learning
+353,Agile
+353,Scrum
+353,Business intelligence
+353,Risk management
+353,Data mining
+353,Python
+485,Emerging Technologies
+485,Algorithms
+485,Python
+485,Data Analysis
+485,Power BI
+485,Machine Learning
+517,Python
+517,Github
+517,Data Analysis
+517,Natural Language Processing
+517,Microsoft Azure
+517,Machine Learning
+555,Supply chain
+555,Bidding
+555,Orchestration
+555,Analytical
+555,Machine Learning
+555,Network security
+555,Open source
+555,Monitoring
+597,Computer science
+597,Product management
+597,Data Science
+597,SAS
+597,Coding
+597,Analytical
+597,SPSS
+597,SQL
+695,Hive
+695,Hadoop
+695,Big Data
+695,Python
+695,Data Engineering
+695,Spark
+695,SCALA
+695,Data
+939,Data Science
+939,Gen AI
+939,Machine Learning
+939,Data Bricks
+939,Tensorflow
+939,Natural Language Processing
+939,Aiml
+1306,C#
+1306,Python
+1306,Project management
+1306,C++
+1306,Css
+1306,Software Development
+1306,C
+1306,Oracle
+1406,Automation
+1406,Interpersonal skills
+1406,Accounting
+1406,Reconciliation
+1406,Workflow
+1406,Perl
+1406,MS Office
+1429,Automation
+1429,Data Analysis
+1429,Metadata
+1429,Banking
+1429,Stored procedures
+1429,SSIS
+1429,Microsoft
+1429,Financial services
+1638,Stakeholder Engagement
+1638,Automation
+1638,Bloomberg
+1638,Analytical
+1638,Market intelligence
+1638,Machine Learning
+1638,Market Data
+1676,RCA
+1676,Software design
+1676,Version control
+1676,Coding
+1676,Machine Learning
+1676,Data structures
+1676,Project delivery
+1676,Monitoring
+1902,Airflow
+1902,Kafka
+1902,Databricks
+1902,Spark
+1902,Data
+1902,Data Bricks
+1902,SR
+1902,Azure Data Factory
+1904,NoSQL
+1904,Python
+1904,Stakeholder Communication
+1904,Ai
+1904,Databricks
+1904,Power BI
+1904,Business intelligence
+1904,Data Engineering
+1956,Databricks Engineer
+1956,Azure Data Factory
+1956,Microsoft Fabric
+1956,Data Bricks
+1956,Fabric
+1956,Microsoft
+2012,Snowflake
+2012,DBT
+2012,Data Build Tool
+2012,Python
+2012,Scripting
+2576,GIS
+2576,Database Maintenance
+2576,Data Analysis
+2576,Data management
+2576,Analysis
+2576,Management
+2685,Computer science
+2685,Interpersonal skills
+2685,Time Series Analysis
+2685,Data Governance
+2685,Hypothesis Testing
+2685,Data quality
+2685,Data Visualization
+2742,Computer science
+2742,Data Analysis
+2742,Analytical
+2742,Data collection
+2742,Market research
+2742,Customer engagement
+2742,Internship
+2742,SQL
+3287,Data Science
+3287,GCP
+3287,Bigquery
+3287,Python
+3287,Langchain
+3287,Langgraph
+3295,S3
+3295,Compliance
+3295,Cassandra
+3295,Ai
+3295,Kafka
+3295,Machine Learning
+3295,Devops
+3310,Data Lake
+3310,Emr
+3310,Life sciences
+3310,Data modeling
+3402,Computer science
+3402,GCP
+3402,Risk assessment
+3402,Artificial Intelligence
+3402,Data processing
+3402,Scheduling
+3402,Open source
+3424,Telecom
+3424,Data Analysis
+3424,French
+3424,SOA
+3424,Machine Learning
+3424,Data mining
+3424,Analytics
+3428,Computer vision
+3428,C++
+3428,Coding
+3428,Analytical
+3428,Artificial Intelligence
+3428,Machine Learning
+3428,HTML
+3428,Analytics
+4103,Data Analysis
+4103,Python
+4103,SQL
+4103,Data
+4103,Analytics
+4123,Process design
+4123,Google Analytics
+4123,Market research
+4123,Data quality
+4123,CRM
+4164,Pyspark
+4164,Data Engineering
+4164,Hadoop
+4164,Data Warehousing
+4164,SQL
+4164,Spark
+4164,AWS
+4164,Engineering
+4772,Computer science
+4772,Data modeling
+4772,Javascript
+4772,Presales
+4772,Monitoring
+4772,SQL
+4772,CRM
+4772,Python
+4934,Service management
+4934,Automation
+4934,Ticketing
+4934,Senior Analyst
+4934,Stakeholder management
+4989,Accounts Receivable
+4989,ERP
+4989,Operational Support
+4989,Accounts Payable
+4989,Workday
+4989,Microsoft Dynamics
+5015,SAN
+5015,Data validation
+5015,Agile
+5015,Data processing
+5015,Medical insurance
+5015,Teradata
+5015,Operations
+5015,Monitoring
+5062,Sales
+5062,Data Science
+5062,Bfsi
+5062,Shaping
+5062,Consulting
+5062,Healthcare
+5062,B2B Sales
+5532,Project management
+5532,Full Stack
+5532,PMP
+5532,Program Management
+5532,Project delivery
+5769,Project management
+5769,Data Analysis
+5769,Gap analysis
+5769,Business analysis
+5769,UAT
+5769,Power BI
+5769,Business Analytics
+5790,Computer science
+5790,Business administration
+5790,Analytical
+5790,Agile
+5790,Project planning
+5790,JIRA
+5817,Data Analysis
+5817,Manager Quality Assurance
+5817,Business analysis
+5817,Competitive analysis
+5817,Project management
+5817,Process improvement
+5817,Market research
+5817,Business strategy
+5880,Computer science
+5880,Automation
+5880,Backend
+5880,Front end
+5880,Version control
+5880,Postgresql
+5880,Django
+5880,SQL
+5915,Training
+5915,Backend
+5915,Simulation
+5915,Machine Learning
+5915,Schema
+5915,Data quality
+5915,Monitoring
+5915,Analytics
+6087,Data validation
+6087,Github
+6087,NoSQL
+6087,Data modeling
+6087,Data Governance
+6087,Data quality
+6087,MongoDB
+6087,Apache
+6162,Product management
+6162,SAN
+6162,Automation
+6162,Billing
+6162,Technical Architecture
+6162,Business intelligence
+6162,Information technology
+6162,Technical support
+6198,Training
+6198,Usage
+6198,Compliance
+6198,Machine Learning
+6198,Cloud
+6198,Infrastructure
+6198,Deployment
+6198,Management
+6228,Computer science
+6228,Process automation
+6228,Orchestration
+6228,Artificial Intelligence
+6228,Workflow
+6228,Continuous improvement
+6241,Business analysis
+6241,Time management
+6241,Analytical
+6241,Project management
+6241,Production
+6241,User acceptance testing
+6248,Front office
+6248,Wealth management
+6248,Query
+6248,Manager Technology
+6248,Research
+6248,JIRA
+6248,Portfolio management
+6455,Pyspark
+6455,Datafactory
+6455,Data Engineering
+6455,Delta Lake
+6455,Devops
+6455,Data Lake
+6455,Spark
+6455,Python
+6715,Loans
+6715,Data management
+6715,Analytical
+6715,Data quality
+6715,Data Mapping
+6715,Adobe
+6776,Data management
+6776,Business analysis
+6776,Enterprise architecture
+6776,Consulting
+6776,Data quality
+6776,Data Mapping
+6860,Compliance
+6860,Procurement
+6860,Automation
+6860,Financial services
+6860,Use Cases
+6860,Accounting
+6860,Servicenow
+7020,Market research
+7020,Market analysis
+7020,Marketing
+7020,Product management
+7020,Project management
+7020,Data Analysis
+7183,Data Analysis
+7183,Operational Support
+7183,Data management
+7183,Bloomberg
+7183,Asset management
+7183,Financial services
+7276,Business Analytics
+7276,Tableau
+7276,SQL
+7276,Python
+7276,Analytics
+7276,Business analysis
+7356,ERP
+7356,Project management
+7356,Data Analysis
+7356,Configuration
+7356,Business analysis
+7356,Accounting
+7356,User Stories
+7530,Hlookup
+7530,Macros
+7530,Data management
+7530,Data Analysis
+7530,MIS Reporting
+7530,Anti Money Laundering
+7530,Pivot Table
+7530,Dbms
+7541,Data Analysis
+7541,Data management
+7541,Software
+7541,ISO
+7541,Dbms
+7541,Excel
+7922,Process design
+7922,Data Analysis
+7922,Operational excellence
+7922,Process improvement
+7922,Analytical
+7922,Visio
+7922,Continuous improvement
+7963,Automation
+7963,Data Analysis
+7963,Product engineering
+7963,Billing
+7963,Agile methodology
+7963,Macros
+7963,Analytics
+7963,SQL
+8012,GCP
+8012,Bigquery
+8012,Python
+8012,Data Flow
+8012,Big Data
+8012,Dataproc
+8012,Spark
+8041,Automation
+8041,Machine Learning
+8041,Data quality
+8041,Business strategy
+8041,Operations
+8041,AWS
+8084,SQL queries
+8084,Automation
+8084,Data management
+8084,Finance
+8084,Issue resolution
+8084,Data quality
+8084,Data Analysis
+8131,Data Analysis
+8131,Data management
+8131,Information security
+8131,Analytical
+8131,SQL
+8131,Data collection
+8131,Market research
+8131,Business intelligence
+8197,Data Analysis
+8197,Financial reporting
+8197,Analytical
+8197,Equity
+8197,Dbms
+8197,Technical support
+8197,Financial services
+8250,Automation
+8250,Change management
+8250,Powershell
+8250,Equity
+8250,Medical insurance
+8250,Financial services
+8348,Financial Analysis
+8348,Aml
+8348,Risk management
+8348,Data Analysis
+8348,Anti Money Laundering
+8348,Team Management
+8348,Investment Banking
+8348,Auditing
+8354,Excel
+8354,Data management
+8354,Power BI
+8354,Data Analysis
+8354,MS Office
+8354,Powerpoint
+8421,Analytical skills
+8421,Backend
+8421,Data Analysis
+8421,Assurance
+8421,Product Life Cycle
+8421,Market research
+8521,SAN
+8521,French
+8521,C
+8521,PDF
+8521,Focus
+8521,Senior Data Analyst
+8669,Data Analysis
+8669,Business Requirements
+8669,Gap analysis
+8669,Documentation
+8669,Business analysis
+8669,UAT
+8669,Process improvement
+8669,User Stories
+8709,Automation
+8709,Compliance
+8709,Powershell
+8709,Banking
+8709,Subject Matter Expert
+8974,Excel
+8974,MIS Reporting
+8974,MIS
+8974,ERP
+8974,Data Integrity
+8974,Financial reporting
+8974,Business Analytics
+9110,SAP
+9110,Procurement
+9110,Capital Markets
+9110,Accounting
+9110,Finance
+9110,Banking
+9110,Ai
+9114,Insurance
+9114,Data Analysis
+9114,Quality Control
+9114,Presentation Skills
+9114,Pivot Table
+9114,VLOOKUP
+9114,Dashboards
+9449,Media
+9449,Management
+9634,Data Analysis
+9634,Accounting
+9634,Accounts Payable
+9943,Data Analysis
+9943,SAP
+9943,Data management
+9943,Analytical
+9943,Consulting
+9943,Data collection
+9943,Data mining
+10061,Data Analysis
+10061,Data management
+10061,MIS
+10061,Analytical
+10061,Data collection
+10061,Strategic planning
+10061,Troubleshooting
+10061,Information technology
+10156,Semiconductor
+10156,Data Analysis
+10156,SAS
+10156,Machine Learning
+10486,Generative Ai
+10486,LLM
+10486,Agentic Ai
+10486,Langchain
+10486,Artificial Intelligence
+10486,Natural Language Processing
+10486,Machine Learning
+10486,Deep Learning
+10533,Digital
+10533,Digital Marketing
+10533,Data Analysis
+10533,Branding
+10533,Media
+10533,Advertising
+10717,Claims
+10996,MIS Reporting
+10996,Loans
+10996,Finance
+10996,CAD
+10996,Banking
+11252,Computer science
+11252,C++
+11252,Change management
+11252,Machine Learning
+11252,Network security
+11252,Packaging
+11274,Computer science
+11274,GCP
+11274,Analytical
+11274,Machine Learning
+11274,SCALA
+11274,Natural Language Processing
+11274,Data mining
+11318,Generative Ai
+11318,Machine Learning
+11318,Python
+11318,Agentic Ai
+11318,Langchain
+11318,Langgraph
+11318,RAG
+11318,LLM
+11409,Cd
+11409,Continuous Integration
+11409,Algorithms
+11409,Python
+11409,Operating Systems
+11409,Power BI
+11409,Ci/Cd
+11409,Networking
+11827,Python
+11827,C++
+11827,Project management
+11827,C
+11827,Natural Language Processing
+11827,Plc
+11827,Microsoft Azure
+12099,Computer science
+12099,Machine Learning
+12099,Cloud
+12099,Database
+12099,Manager Technology
+12099,Deployment
+12099,Natural Language Processing
+12099,Open source
+12100,Data Analysis
+12100,Backend
+12100,Version control
+12100,Machine Learning
+12100,System design
+12100,Data structures
+12100,Data quality
+12100,Predictive Modeling
+12356,Unix
+12356,Performance tuning
+12356,Automation
+12356,Networking
+12356,Data modeling
+12356,Agile
+12356,Network security
+12356,Investment Banking
+12451,SOC
+12493,Training
+12493,Deep Learning
+12493,Usage
+12493,Linux
+12493,Opencv
+12493,Web development
+12493,Machine Learning
+12493,Data quality
+12615,C#
+12615,Application software
+12615,Software Development
+12615,Sharepoint
+12619,Machine Learning
+12619,Ml Engineer
+12619,Gen AI
+12619,NLP
+12619,Artificial Intelligence
+12794,Testing
+12794,Software Testing
+12794,Analysis
+12807,Machine Learning
+12807,Python
+12807,Pyspark
+12807,Cloud
+12807,Machine
+12807,SR
+12913,Selection process
+12913,Automation
+12913,Analytical
+12913,Intellectual property
+12913,Manager Technology
+12913,Business strategy
+12918,Compliance
+12918,Power BI
+12918,Regulatory Compliance
+12918,User Experience
+12918,Subject Matter Expert
+13283,Compliance
+13283,Risk management
+13283,Python
+13283,Forecasting
+13283,Pyspark
+13283,Machine Learning
+13344,Computer science
+13344,Backend
+13344,Coding
+13344,Postgresql
+13344,Social media
+13344,Debugging
+13344,Machine Learning
+13344,Microsoft
+13349,Computer science
+13349,Performance management
+13349,Data modeling
+13349,Machine Learning
+13349,Management consulting
+13349,Troubleshooting
+13349,Risk management
+13357,Artificial Intelligence
+13357,System integration
+13357,Machine Learning
+13357,Cloud
+13357,Manager Technology
+13357,Presales
+13357,System design
+13357,Monitoring
+13418,Recruitment
+13418,Hiring
+13493,Product management
+13493,SAAS
+13493,Artificial Intelligence
+13493,Workflow
+13493,LLM
+13493,Agentic Ai
+13538,Operations Management
+13538,Python
+13538,Project management
+13538,Natural Language Processing
+13538,Team Management
+13538,Neural Networks
+13538,Machine Learning
+13538,Artificial Intelligence
+13653,EDI
+13653,Monitoring
+13653,SAP
+13717,Algorithms
+13717,Python
+13717,Natural Language Processing
+13717,Data Pipelines
+13717,Mathematics
+13717,Ai Solutions
+13717,Ai
+13717,Cloud Platforms
+13734,Deep Learning
+13734,Architecture
+13734,Analytical
+13734,Machine Learning
+13734,Data collection
+13734,Data Visualization
+13734,Data mining
+13771,Agentic Ai
+13771,Generative Ai
+13771,Artificial Intelligence
+13771,Retrieval Augmented Generation
+13771,Machine Learning
+13771,Intelligence
+13771,Machine
+13771,Generation
+13793,Terraform
+13838,Emerging Technologies
+13838,Information technology
+13838,Big Data Analytics
+13838,Teaching
+13838,Engineering
+13838,Machine Learning
+13838,Career development
+13838,Artificial Intelligence
+13891,GCP
+13891,Python
+13891,Vertex
+13891,Ai
+13891,LLM
+13891,Machine Learning
+13948,Ai
+13948,Automation
+13948,Sales
+13948,Compliance
+13948,Artificial Intelligence
+13948,Operations
+13948,Machine Learning
+14101,LLM
+14101,Python
+14101,Tensorflow
+14101,Agentic Ai
+14367,Basic
+14367,Publishing
+14367,Artificial Intelligence
+14367,SEO
+14367,Digital Marketing
+14367,Microsoft
+14436,Usage
+14436,Sales
+14436,Networking
+14436,Artificial Intelligence
+14436,Focus
+14436,Manager Technology
+14436,Financial services
+14563,Artificial Intelligence
+14563,Teaching
+14563,Aiml
+14616,Kubernetes
+14616,Cd
+14616,Python
+14616,Microsoft Azure
+14616,Cloud Platforms
+14891,Computer vision
+14891,Analytical
+14891,Artificial Intelligence
+14891,Machine Learning
+14891,Predictive Modeling
+14891,Natural Language Processing
+14891,Open source
+14891,Internship
+14993,C#
+14993,Chatbot
+14993,Css
+14993,Natural Language Processing
+14993,Ai Solutions
+14993,Machine Learning
+15007,Training
+15007,Usage
+15007,Transcription
+15007,Coding
+15007,Project documentation
+15007,Artificial Intelligence
+15007,Shaping
+15007,Legal
+15154,Backend
+15154,Architecture
+15154,Coding
+15154,Machine Learning
+15154,Javascript
+15154,Agile
+15154,Continuous improvement
+15281,Python
+15281,Pyspark
+15281,Azure
+15281,Data Extraction
+15281,AWS
+15281,SQL
+15281,Data
+15408,Computer science
+15408,ERP
+15408,Automation
+15408,Data management
+15408,Coding
+15408,Apache
+15408,Information technology
+15408,Monitoring
+15433,Computer science
+15433,C++
+15433,GIT
+15433,NoSQL
+15433,Linux
+15433,SQL
+15515,GCP
+15515,Postgresql
+15515,SQL
+15515,Python
+15515,Technical Documentation
+15547,Kafka
+15547,Microsoft
+15576,Data Engineering
+15576,GCP
+15576,Bigquery
+15576,Python
+15576,Engineering
+15576,Big Data
+15576,Data
+15685,Production support
+15685,Data management
+15685,Process documentation
+15685,Infrastructure
+15685,Operations
+15685,Monitoring
+15685,Python
+15845,Analytical
+15845,Stored procedures
+15845,Data Visualization
+15845,Data mining
+15845,Analytics
+15845,SQL
+15845,Sales
+16129,Hive
+16129,Modeling
+16129,Glue
+16129,Amazon Redshift
+16129,Payments
+16129,Data Warehousing
+16129,Emr
+16363,Computer science
+16363,PMP
+16363,Project management
+16363,Analytical
+16363,Social media
+16363,Agile
+16363,HTML
+16363,Data Analysis
+16379,Python
+16379,Rest
+16379,Github
+16379,Data validation
+16379,Ai
+16379,Pyspark
+16468,SQL
+16468,Development
+16468,ETL
+16468,Tools
+16504,SQL
+16504,PHP
+16504,E-commerce
+16504,Development
+16504,Software
+16504,Software Development
+16564,Software development life cycle
+16564,Development
+16564,Software Development
+16564,Software
+16564,.Net
+16806,CRM
+16806,Cloud
+16806,Salesforce
+16866,Sap Hana
+16866,Administration
+17182,Integration
+17182,SQL
+17182,Financial services
+17182,Business Analytics
+17182,Bfsi
+17182,API
+17182,JIRA
+17182,Finance
+17234,Statistical Modeling
+17234,Analytical
+17234,Hypothesis Testing
+17234,Financial services
+17329,Due diligence
+17329,Usage
+17329,Process mapping
+17329,Analytical
+17329,Gap analysis
+17329,Test cases
+17456,ERP
+17456,PMP
+17456,Diagnostics
+17456,Life sciences
+17456,Oracle
+17456,Troubleshooting
+17600,Business analysis
+17600,Aws Cloud
+17600,SQL
+17600,Healthcare
+17601,Analytics
+17601,SQL
+17601,Python
+17601,Business analysis
+17601,Production
+17601,Analysis
+17706,Data validation
+17706,SAP
+17706,Technical leadership
+17706,System design
+17706,Business strategy
+17706,Downstream
+17706,Salesforce
+17784,Design
+17784,Business analysis
+17784,Architecture
+17784,Development
+17812,Loans
+17812,Front office
+17812,Trade finance
+17812,Back office
+17812,Stored procedures
+17812,Risk management
+17812,SDLC
+17839,Automation Testing
+17839,Manager Quality Assurance
+17839,Wealth management
+17839,Project planning
+17839,Gap analysis
+17865,Team Management
+17865,Manager Technology
+17865,Management
+17865,Project delivery
+17865,Resource management
+17971,Performance management
+17971,Business analysis
+17971,Bfsi
+17971,Analytical
+17971,Management consulting
+17971,Gap analysis
+17971,Oracle
+18013,Brd
+18013,Analysis
+18013,FRD
+18013,UAT
+18013,Development
+18013,Test cases
+18148,Root cause analysis
+18148,Automation
+18148,Interpersonal skills
+18148,Process improvement
+18148,Asset management
+18148,Operations
+18329,Project management
+18329,Program Management
+18329,Business solutions
+18329,Business analysis
+18329,Business Development
+18329,Networking
+18329,Market research
+18329,Presales
+18570,SAP
+18570,Data management
+18570,Senior Business Analyst
+18570,Oracle
+18617,Order management
+18617,Business analysis
+18617,Management
+18705,ERP
+18705,Automation
+18705,SAP
+18705,Process improvement
+18705,Financial planning
+18705,Wellness
+18705,Budgeting
+18757,Change management
+18757,PMP
+18757,Business transformation
+18757,Business analysis
+18757,Process improvement
+18757,Consulting
+18974,Backend
+18974,Front end
+18974,Configuration management
+18974,Postgresql
+18974,Integration testing
+18974,Agile
+18974,Packaging
+19041,Product management
+19041,Brd
+19041,FRD
+19041,Business analysis
+19041,Gap analysis
+19041,Use Cases
+19045,Excel
+19045,Agile scrum
+19045,Agile
+19045,Business analysis
+19045,Scrum
+19139,Stakeholder Engagement
+19139,Reinsurance
+19139,Business analysis
+19139,Stakeholder management
+19140,Supply chain
+19140,Procurement
+19140,Business process
+19140,Social media
+19140,Consulting
+19140,Presales
+19244,Supply chain
+19244,Change management
+19244,ERP
+19244,SAP
+19244,Business analysis
+19244,Consulting
+19244,Budgeting
+19244,Oracle
+19482,Business Consulting
+19482,Internal Audit
+19482,Compliance
+19482,Risk assessment
+19482,Process improvement
+19482,Risk management
+19482,Business analysis
+19602,Business Analytics
+19602,Google Sheets
+19602,Power BI
+19602,Bi Tools
+19602,Tableau
+19631,Sales
+19631,Business analysis
+19631,Time management
+19631,Analytical
+19631,Production
+19631,Manager Technology
+19708,Process optimization
+19708,Manager Quality Assurance
+19708,Project management
+19708,Process improvement
+19708,Analytical
+19708,Resource allocation
+19708,Project planning
+19708,Project delivery
+19778,Training
+19778,Senior Analyst
+19778,Corporate
+19778,Research
+19793,Procurement
+19793,TDS
+19793,ERP
+19793,SAP
+19793,Process improvement
+19834,Procurement
+19834,Supply chain
+19834,Computer science
+19834,Analytical
+19834,Scheduling
+19834,Customer service
+19834,Troubleshooting
+19837,Business Requirements
+19837,Requirements
+19837,Business analysis
+19928,Payroll
+19928,PMP
+19928,Project management
+19928,Agile
+19928,Management
+19956,Innovation
+19956,Project management
+19956,New Business
+19956,Business analysis
+19956,Business Development
+19956,Technology solutions
+19956,Sales
+20047,ETL
+20047,Automation
+20047,Data Pipelines
+20047,Waterfall
+20047,SQL
+20047,Data Warehouse
+20047,Informatica
+20047,JIRA
+20088,C++
+20088,Project management
+20088,Software Development
+20088,C
+20088,Software Testing
+20088,Program Management
+20088,Business analysis
+20394,Java
+20394,Kafka
+20394,Angular
+20394,Full Stack
+20394,Spring Boot
+20445,IT services
+20445,Performance tuning
+20445,GIT
+20445,Web technologies
+20445,Coding
+20445,Troubleshooting
+20445,Project delivery
+20450,Order management
+20450,Automation
+20450,Change management
+20450,SAP
+20450,Business analysis
+20450,Billing
+20450,EDI
+20629,Emerging Technologies
+20629,Python
+20629,C++
+20629,Project management
+20629,Software Development
+20629,Business analysis
+20629,Problem Solving
+20629,Artificial Intelligence
+20783,Business analysis
+20811,C#
+20811,Project management
+20811,Software Development
+20811,Oracle
+20811,Version control
+20811,Business analysis
+20811,Javascript
+20894,Backend
+20894,SAP
+20894,Manager Quality Assurance
+20894,Coding
+20894,Javascript
+20894,Agile
+20894,HTML
+20894,Troubleshooting
+21161,ERP
+21161,Lead generation
+21191,Team Management
+21191,Hrsd
+21191,Resource management
+21191,Management
+21236,ERP
+21236,Manager Quality Assurance
+21236,Business analysis
+21236,Project management
+21236,Analytical
+21236,CMS
+21236,Software development life cycle
+21236,E-commerce
+21377,ERP
+21377,Team Management
+21377,Customer service
+21385,BPO
+21385,Cold calling
+21385,Networking
+21385,Social media
+21385,Customer support
+21385,Customer service
+21487,Project management
+21487,Business analysis
+21487,Training
+21487,Talent acquisition
+21487,Operations
+21495,Computer science
+21495,Performance tuning
+21495,Front end
+21495,Coding
+21495,JSON
+21495,Financial services
+21495,CRM

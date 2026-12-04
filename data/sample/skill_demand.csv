@@ -1,0 +1,3338 @@
+role,skill,job_count,pct_of_jobs
+Business Analyst,.Net,24,0.5
+Business Analyst,.Net Core,12,0.3
+Business Analyst,API,20,0.4
+Business Analyst,AWS,12,0.3
+Business Analyst,Access management,14,0.3
+Business Analyst,Account management,23,0.5
+Business Analyst,Accounting,74,1.6
+Business Analyst,Accounts Payable,8,0.2
+Business Analyst,Accounts Receivable,13,0.3
+Business Analyst,Administration,53,1.2
+Business Analyst,Adobe,26,0.6
+Business Analyst,Advanced Analytics,5,0.1
+Business Analyst,Advertising,7,0.2
+Business Analyst,Aerospace,8,0.2
+Business Analyst,Agentic Ai,4,0.1
+Business Analyst,Agile,468,10.4
+Business Analyst,Agile development,15,0.3
+Business Analyst,Agile methodology,32,0.7
+Business Analyst,Agile scrum,32,0.7
+Business Analyst,Ai,56,1.2
+Business Analyst,Ai Solutions,5,0.1
+Business Analyst,Aiml,6,0.1
+Business Analyst,Algorithms,4,0.1
+Business Analyst,Amazon Redshift,1,0.0
+Business Analyst,Aml,11,0.2
+Business Analyst,Analysis,185,4.1
+Business Analyst,Analyst,18,0.4
+Business Analyst,Analytical,555,12.3
+Business Analyst,Analytical skills,114,2.5
+Business Analyst,Analytics,223,5.0
+Business Analyst,Android,15,0.3
+Business Analyst,Angular,13,0.3
+Business Analyst,Anti Money Laundering,19,0.4
+Business Analyst,Apache,3,0.1
+Business Analyst,Apex,29,0.6
+Business Analyst,Api Integration,15,0.3
+Business Analyst,Application development,75,1.7
+Business Analyst,Application programming,13,0.3
+Business Analyst,Application software,16,0.4
+Business Analyst,Application support,30,0.7
+Business Analyst,Architect,6,0.1
+Business Analyst,Architectural design,4,0.1
+Business Analyst,Architecture,85,1.9
+Business Analyst,Artificial Intelligence,49,1.1
+Business Analyst,Asset management,44,1.0
+Business Analyst,Assurance,76,1.7
+Business Analyst,Auditing,20,0.4
+Business Analyst,AutoCAD,10,0.2
+Business Analyst,Automation,381,8.5
+Business Analyst,Automation Testing,58,1.3
+Business Analyst,Automotive,11,0.2
+Business Analyst,Aviation,9,0.2
+Business Analyst,Aws Cloud,8,0.2
+Business Analyst,Aws Glue,3,0.1
+Business Analyst,Azure,23,0.5
+Business Analyst,Azure Cloud,2,0.0
+Business Analyst,Azure Data Factory,1,0.0
+Business Analyst,Azure Data Lake,1,0.0
+Business Analyst,Azure Databricks,1,0.0
+Business Analyst,Azure Devops,8,0.2
+Business Analyst,B2B,15,0.3
+Business Analyst,B2B Sales,5,0.1
+Business Analyst,BPO,18,0.4
+Business Analyst,Back office,18,0.4
+Business Analyst,Backend,49,1.1
+Business Analyst,Balance Sheet,11,0.2
+Business Analyst,Banking,62,1.4
+Business Analyst,Basic,12,0.3
+Business Analyst,Bfsi,49,1.1
+Business Analyst,Bi,26,0.6
+Business Analyst,Bi Tools,9,0.2
+Business Analyst,Bidding,20,0.4
+Business Analyst,Big Data,2,0.0
+Business Analyst,Billing,72,1.6
+Business Analyst,Bloomberg,14,0.3
+Business Analyst,Branding,3,0.1
+Business Analyst,Brd,91,2.0
+Business Analyst,Budgeting,63,1.4
+Business Analyst,Business Analytics,149,3.3
+Business Analyst,Business Consulting,67,1.5
+Business Analyst,Business Development,173,3.8
+Business Analyst,Business Intelligence Reporting,17,0.4
+Business Analyst,Business Operations,22,0.5
+Business Analyst,Business Processes,33,0.7
+Business Analyst,Business Requirement Analysis,21,0.5
+Business Analyst,Business Requirements,70,1.6
+Business Analyst,Business Rules,30,0.7
+Business Analyst,Business administration,14,0.3
+Business Analyst,Business analysis,1681,37.3
+Business Analyst,Business intelligence,107,2.4
+Business Analyst,Business planning,45,1.0
+Business Analyst,Business process,155,3.4
+Business Analyst,Business solutions,49,1.1
+Business Analyst,Business strategy,96,2.1
+Business Analyst,Business transformation,57,1.3
+Business Analyst,C,48,1.1
+Business Analyst,C#,50,1.1
+Business Analyst,C++,41,0.9
+Business Analyst,CAD,9,0.2
+Business Analyst,CMS,11,0.2
+Business Analyst,CRM,50,1.1
+Business Analyst,Campaign management,4,0.1
+Business Analyst,Capital Market,41,0.9
+Business Analyst,Capital Markets,17,0.4
+Business Analyst,Career development,20,0.4
+Business Analyst,Cash flow,18,0.4
+Business Analyst,Cash management,24,0.5
+Business Analyst,Cassandra,3,0.1
+Business Analyst,Cd,3,0.1
+Business Analyst,Change management,200,4.4
+Business Analyst,Channel Sales,16,0.4
+Business Analyst,Chatbot,5,0.1
+Business Analyst,Ci/Cd,11,0.2
+Business Analyst,Claims,42,0.9
+Business Analyst,Client,14,0.3
+Business Analyst,Client management,18,0.4
+Business Analyst,Client servicing,14,0.3
+Business Analyst,Cloud,102,2.3
+Business Analyst,Cloud Platform,1,0.0
+Business Analyst,Cloud Platforms,4,0.1
+Business Analyst,Cloud Services,3,0.1
+Business Analyst,Cloud computing,11,0.2
+Business Analyst,Cloudera,1,0.0
+Business Analyst,Coaching,7,0.2
+Business Analyst,Coding,140,3.1
+Business Analyst,Cognos,6,0.1
+Business Analyst,Cold calling,11,0.2
+Business Analyst,Communication And Interpersonal Skills,12,0.3
+Business Analyst,Communication Skills,54,1.2
+Business Analyst,Competitive analysis,13,0.3
+Business Analyst,Compliance,106,2.4
+Business Analyst,Computer science,194,4.3
+Business Analyst,Conditional Formatting,1,0.0
+Business Analyst,Configuration,38,0.8
+Business Analyst,Configuration management,16,0.4
+Business Analyst,Confluence,35,0.8
+Business Analyst,Construction,6,0.1
+Business Analyst,Consulting,246,5.5
+Business Analyst,Continuous Integration,10,0.2
+Business Analyst,Continuous improvement,95,2.1
+Business Analyst,Contract management,19,0.4
+Business Analyst,Coordination,16,0.4
+Business Analyst,Core,22,0.5
+Business Analyst,Core Java,20,0.4
+Business Analyst,Corporate,18,0.4
+Business Analyst,Corporate finance,6,0.1
+Business Analyst,Costing,15,0.3
+Business Analyst,Credit Risk,25,0.6
+Business Analyst,Css,36,0.8
+Business Analyst,Customer Relationship,7,0.2
+Business Analyst,Customer engagement,5,0.1
+Business Analyst,Customer experience,19,0.4
+Business Analyst,Customer satisfaction,19,0.4
+Business Analyst,Customer service,98,2.2
+Business Analyst,Customer support,18,0.4
+Business Analyst,Cyber Security,6,0.1
+Business Analyst,DNS,38,0.8
+Business Analyst,Dashboards,16,0.4
+Business Analyst,Data,25,0.6
+Business Analyst,Data Analysis,192,4.3
+Business Analyst,Data Architect,1,0.0
+Business Analyst,Data Architecture,5,0.1
+Business Analyst,Data Bricks,3,0.1
+Business Analyst,Data Cleansing,4,0.1
+Business Analyst,Data Engineering,5,0.1
+Business Analyst,Data Entry,3,0.1
+Business Analyst,Data Extraction,1,0.0
+Business Analyst,Data Governance,12,0.3
+Business Analyst,Data Integration,1,0.0
+Business Analyst,Data Integrity,23,0.5
+Business Analyst,Data Manipulation,3,0.1
+Business Analyst,Data Mapping,20,0.4
+Business Analyst,Data Pipelines,5,0.1
+Business Analyst,Data Privacy,5,0.1
+Business Analyst,Data Reporting,1,0.0
+Business Analyst,Data Science,14,0.3
+Business Analyst,Data Security,11,0.2
+Business Analyst,Data Visualization,23,0.5
+Business Analyst,Data Warehouse,7,0.2
+Business Analyst,Data Warehousing,19,0.4
+Business Analyst,Data collection,31,0.7
+Business Analyst,Data management,97,2.2
+Business Analyst,Data migration,54,1.2
+Business Analyst,Data mining,5,0.1
+Business Analyst,Data modeling,98,2.2
+Business Analyst,Data processing,17,0.4
+Business Analyst,Data quality,51,1.1
+Business Analyst,Data structures,19,0.4
+Business Analyst,Data validation,27,0.6
+Business Analyst,Database,17,0.4
+Business Analyst,Database Maintenance,4,0.1
+Business Analyst,Database administration,2,0.0
+Business Analyst,Database design,22,0.5
+Business Analyst,Database management,4,0.1
+Business Analyst,Databricks,3,0.1
+Business Analyst,Databricks Engineer,1,0.0
+Business Analyst,Datastage,3,0.1
+Business Analyst,Dax,2,0.0
+Business Analyst,Db2,15,0.3
+Business Analyst,Dbms,21,0.5
+Business Analyst,Debugging,59,1.3
+Business Analyst,Deep Learning,1,0.0
+Business Analyst,Delta,2,0.0
+Business Analyst,Demand Forecasting,3,0.1
+Business Analyst,Deployment,15,0.3
+Business Analyst,Design,50,1.1
+Business Analyst,Design development,19,0.4
+Business Analyst,Development,106,2.4
+Business Analyst,Devops,20,0.4
+Business Analyst,Diagnostics,5,0.1
+Business Analyst,Digital,38,0.8
+Business Analyst,Digital Marketing,59,1.3
+Business Analyst,Digital Transformation,23,0.5
+Business Analyst,Disaster recovery,4,0.1
+Business Analyst,Django,2,0.0
+Business Analyst,Docker,4,0.1
+Business Analyst,Documentation,104,2.3
+Business Analyst,Downstream,5,0.1
+Business Analyst,Due diligence,23,0.5
+Business Analyst,E-commerce,21,0.5
+Business Analyst,EDI,14,0.3
+Business Analyst,ERP,209,4.6
+Business Analyst,ETL,17,0.4
+Business Analyst,ETL Testing,1,0.0
+Business Analyst,Elt,1,0.0
+Business Analyst,Email marketing,12,0.3
+Business Analyst,Emerging Technologies,11,0.2
+Business Analyst,Emr,7,0.2
+Business Analyst,Engineering,13,0.3
+Business Analyst,Engineering Design,4,0.1
+Business Analyst,Engineering services,3,0.1
+Business Analyst,Enterprise applications,41,0.9
+Business Analyst,Enterprise architecture,15,0.3
+Business Analyst,Equity,18,0.4
+Business Analyst,Etl Pipelines,2,0.0
+Business Analyst,Excel,145,3.2
+Business Analyst,FMCG,7,0.2
+Business Analyst,FRD,46,1.0
+Business Analyst,Fast Api,1,0.0
+Business Analyst,Finance,127,2.8
+Business Analyst,Financial Analysis,103,2.3
+Business Analyst,Financial Modelling,18,0.4
+Business Analyst,Financial Planning And Analysis,15,0.3
+Business Analyst,Financial planning,29,0.6
+Business Analyst,Financial reporting,38,0.8
+Business Analyst,Financial services,107,2.4
+Business Analyst,Financial statements,20,0.4
+Business Analyst,Fintech,15,0.3
+Business Analyst,Fixed income,7,0.2
+Business Analyst,Focus,20,0.4
+Business Analyst,Forecasting,67,1.5
+Business Analyst,French,6,0.1
+Business Analyst,Front end,39,0.9
+Business Analyst,Front office,12,0.3
+Business Analyst,Full Stack,8,0.2
+Business Analyst,Fullstack Development,7,0.2
+Business Analyst,Functional,28,0.6
+Business Analyst,Functional testing,58,1.3
+Business Analyst,GCP,6,0.1
+Business Analyst,GIS,3,0.1
+Business Analyst,GIT,52,1.2
+Business Analyst,Gaming,3,0.1
+Business Analyst,Gap analysis,159,3.5
+Business Analyst,Gen,1,0.0
+Business Analyst,Gen AI,5,0.1
+Business Analyst,GenAI,1,0.0
+Business Analyst,Generative Ai,5,0.1
+Business Analyst,Genetics,4,0.1
+Business Analyst,Genrative Ai,1,0.0
+Business Analyst,Github,15,0.3
+Business Analyst,Glue,1,0.0
+Business Analyst,Google Analytics,17,0.4
+Business Analyst,Google Sheets,6,0.1
+Business Analyst,Governance,1,0.0
+Business Analyst,Graphics,4,0.1
+Business Analyst,HIPAA,10,0.2
+Business Analyst,HP data protector,9,0.2
+Business Analyst,HR,19,0.4
+Business Analyst,HTML,96,2.1
+Business Analyst,HTTP,18,0.4
+Business Analyst,Hadoop,5,0.1
+Business Analyst,Health insurance,49,1.1
+Business Analyst,Healthcare,132,2.9
+Business Analyst,Hibernate,25,0.6
+Business Analyst,Hiring,9,0.2
+Business Analyst,Hive,1,0.0
+Business Analyst,Hlookup,2,0.0
+Business Analyst,Hospitality,12,0.3
+Business Analyst,Hrsd,22,0.5
+Business Analyst,Hypothesis Testing,4,0.1
+Business Analyst,ISO,38,0.8
+Business Analyst,IT services,77,1.7
+Business Analyst,ITSM,32,0.7
+Business Analyst,Image Processing,2,0.0
+Business Analyst,Incident management,17,0.4
+Business Analyst,Informatica,6,0.1
+Business Analyst,Information management,9,0.2
+Business Analyst,Information security,20,0.4
+Business Analyst,Information technology,90,2.0
+Business Analyst,Infrastructure,10,0.2
+Business Analyst,Innovation,7,0.2
+Business Analyst,Instrumentation,2,0.0
+Business Analyst,Insurance,57,1.3
+Business Analyst,Integration,22,0.5
+Business Analyst,Integration testing,26,0.6
+Business Analyst,Intellectual property,2,0.0
+Business Analyst,Intelligence,9,0.2
+Business Analyst,Internal Audit,23,0.5
+Business Analyst,Internship,4,0.1
+Business Analyst,Interpersonal skills,62,1.4
+Business Analyst,Interviewing,2,0.0
+Business Analyst,Investment Banking,54,1.2
+Business Analyst,Investment management,12,0.3
+Business Analyst,Issue resolution,35,0.8
+Business Analyst,JIRA,175,3.9
+Business Analyst,JSON,41,0.9
+Business Analyst,Java,68,1.5
+Business Analyst,Javascript,148,3.3
+Business Analyst,Kafka,4,0.1
+Business Analyst,Kpi,11,0.2
+Business Analyst,Kubernetes,7,0.2
+Business Analyst,LLM,3,0.1
+Business Analyst,Langchain,1,0.0
+Business Analyst,Languages,3,0.1
+Business Analyst,Large Language Model,2,0.0
+Business Analyst,Lead generation,15,0.3
+Business Analyst,Leadership,14,0.3
+Business Analyst,Legal,37,0.8
+Business Analyst,Legal compliance,29,0.6
+Business Analyst,Life Insurance,17,0.4
+Business Analyst,Life sciences,30,0.7
+Business Analyst,Linux,29,0.6
+Business Analyst,Loans,29,0.6
+Business Analyst,Logistic regression,2,0.0
+Business Analyst,Logistics,17,0.4
+Business Analyst,MDM,2,0.0
+Business Analyst,MIS,41,0.9
+Business Analyst,MIS Preparation,4,0.1
+Business Analyst,MIS Reporting,23,0.5
+Business Analyst,MS Office,54,1.2
+Business Analyst,MVC,14,0.3
+Business Analyst,Machine,2,0.0
+Business Analyst,Machine Learning,38,0.8
+Business Analyst,Macros,19,0.4
+Business Analyst,Managed services,11,0.2
+Business Analyst,Management,225,5.0
+Business Analyst,Management Skills,24,0.5
+Business Analyst,Management consulting,59,1.3
+Business Analyst,Management systems,12,0.3
+Business Analyst,Manager Internal Audit,38,0.8
+Business Analyst,Manager Quality Assurance,110,2.4
+Business Analyst,Manager Quality Control,7,0.2
+Business Analyst,Manager Technology,95,2.1
+Business Analyst,Manual Testing,67,1.5
+Business Analyst,Market Data,15,0.3
+Business Analyst,Market analysis,28,0.6
+Business Analyst,Market intelligence,22,0.5
+Business Analyst,Market research,172,3.8
+Business Analyst,Market risk,14,0.3
+Business Analyst,Marketing,54,1.2
+Business Analyst,Marketing Analytics,4,0.1
+Business Analyst,Master Data,1,0.0
+Business Analyst,Master Data Management,4,0.1
+Business Analyst,Maven,16,0.4
+Business Analyst,Media,9,0.2
+Business Analyst,Medical insurance,8,0.2
+Business Analyst,Mentor,6,0.1
+Business Analyst,Metadata,7,0.2
+Business Analyst,Microservices,35,0.8
+Business Analyst,Microsoft,73,1.6
+Business Analyst,Microsoft Azure,29,0.6
+Business Analyst,Microsoft Dynamics,28,0.6
+Business Analyst,Middleware,35,0.8
+Business Analyst,Mining,6,0.1
+Business Analyst,Mlops,1,0.0
+Business Analyst,Modeling,17,0.4
+Business Analyst,MongoDB,1,0.0
+Business Analyst,Monitoring,39,0.9
+Business Analyst,Natural Language Processing,8,0.2
+Business Analyst,Network security,3,0.1
+Business Analyst,Networking,48,1.1
+Business Analyst,Neural Networks,2,0.0
+Business Analyst,New Business,21,0.5
+Business Analyst,NoSQL,10,0.2
+Business Analyst,Node.Js,3,0.1
+Business Analyst,Numpy,1,0.0
+Business Analyst,OLAP,3,0.1
+Business Analyst,Open source,17,0.4
+Business Analyst,Opencv,1,0.0
+Business Analyst,Operating Systems,13,0.3
+Business Analyst,Operational Support,9,0.2
+Business Analyst,Operational excellence,41,0.9
+Business Analyst,Operations,178,4.0
+Business Analyst,Operations Management,22,0.5
+Business Analyst,Operations research,2,0.0
+Business Analyst,Oracle,105,2.3
+Business Analyst,Orchestration,4,0.1
+Business Analyst,Order management,34,0.8
+Business Analyst,Outbound,10,0.2
+Business Analyst,Outsourcing,12,0.3
+Business Analyst,PDF,30,0.7
+Business Analyst,PHP,15,0.3
+Business Analyst,PLM,13,0.3
+Business Analyst,PLSQL,33,0.7
+Business Analyst,PMP,45,1.0
+Business Analyst,PPC,8,0.2
+Business Analyst,Packaging,11,0.2
+Business Analyst,Pandas,3,0.1
+Business Analyst,Payments,31,0.7
+Business Analyst,Payroll,24,0.5
+Business Analyst,Performance management,50,1.1
+Business Analyst,Performance optimization,8,0.2
+Business Analyst,Performance testing,27,0.6
+Business Analyst,Performance tuning,49,1.1
+Business Analyst,Perl,3,0.1
+Business Analyst,Pharma,26,0.6
+Business Analyst,Pharmaceutical,10,0.2
+Business Analyst,Photoshop,17,0.4
+Business Analyst,Pipeline,1,0.0
+Business Analyst,Pivot Table,4,0.1
+Business Analyst,Plc,7,0.2
+Business Analyst,Portfolio management,31,0.7
+Business Analyst,Postgresql,21,0.5
+Business Analyst,Power BI,137,3.0
+Business Analyst,Powerpoint,18,0.4
+Business Analyst,Powershell,4,0.1
+Business Analyst,Predictive,1,0.0
+Business Analyst,Predictive Analytics,1,0.0
+Business Analyst,Predictive Modeling,1,0.0
+Business Analyst,Presales,122,2.7
+Business Analyst,Presentation Skills,57,1.3
+Business Analyst,Problem Solving,62,1.4
+Business Analyst,Process,28,0.6
+Business Analyst,Process automation,39,0.9
+Business Analyst,Process design,39,0.9
+Business Analyst,Process documentation,25,0.6
+Business Analyst,Process improvement,174,3.9
+Business Analyst,Process mapping,39,0.9
+Business Analyst,Process optimization,31,0.7
+Business Analyst,Processing,1,0.0
+Business Analyst,Procurement,69,1.5
+Business Analyst,Product Life Cycle,11,0.2
+Business Analyst,Product Strategy,16,0.4
+Business Analyst,Product design,7,0.2
+Business Analyst,Product engineering,23,0.5
+Business Analyst,Product management,103,2.3
+Business Analyst,Production,10,0.2
+Business Analyst,Production support,55,1.2
+Business Analyst,Program,7,0.2
+Business Analyst,Program Management,90,2.0
+Business Analyst,Programming,28,0.6
+Business Analyst,Project,19,0.4
+Business Analyst,Project delivery,44,1.0
+Business Analyst,Project documentation,13,0.3
+Business Analyst,Project management,720,16.0
+Business Analyst,Project planning,52,1.2
+Business Analyst,Prompt Engineering,4,0.1
+Business Analyst,Prototype,16,0.4
+Business Analyst,Publishing,15,0.3
+Business Analyst,Pyspark,3,0.1
+Business Analyst,Python,116,2.6
+Business Analyst,QA,43,1.0
+Business Analyst,Quality,9,0.2
+Business Analyst,Quality Assurance,23,0.5
+Business Analyst,Quality Control,3,0.1
+Business Analyst,Quality standards,15,0.3
+Business Analyst,Query,3,0.1
+Business Analyst,Query Optimization,4,0.1
+Business Analyst,R,5,0.1
+Business Analyst,RCA,11,0.2
+Business Analyst,RDBMS,13,0.3
+Business Analyst,RFP,24,0.5
+Business Analyst,React,5,0.1
+Business Analyst,React.Js,8,0.2
+Business Analyst,Reconciliation,36,0.8
+Business Analyst,Recruitment,22,0.5
+Business Analyst,Regression,5,0.1
+Business Analyst,Regression Testing,45,1.0
+Business Analyst,Regulatory Compliance,11,0.2
+Business Analyst,Regulatory Reporting,14,0.3
+Business Analyst,Reinsurance,23,0.5
+Business Analyst,Relationship building,24,0.5
+Business Analyst,Relationship management,20,0.4
+Business Analyst,Release management,12,0.3
+Business Analyst,Remediation,7,0.2
+Business Analyst,Report generation,6,0.1
+Business Analyst,Report writing,7,0.2
+Business Analyst,Reporting,25,0.6
+Business Analyst,Requirement Gathering,184,4.1
+Business Analyst,Requirements,49,1.1
+Business Analyst,Research,106,2.4
+Business Analyst,Research Analysis,14,0.3
+Business Analyst,Resource allocation,16,0.4
+Business Analyst,Resource management,19,0.4
+Business Analyst,Rest,28,0.6
+Business Analyst,Restful,8,0.2
+Business Analyst,Retail,19,0.4
+Business Analyst,Retrieval Augmented Generation,3,0.1
+Business Analyst,Risk Consulting,28,0.6
+Business Analyst,Risk assessment,32,0.7
+Business Analyst,Risk management,133,3.0
+Business Analyst,Robotics,5,0.1
+Business Analyst,Root cause analysis,20,0.4
+Business Analyst,Rpa,30,0.7
+Business Analyst,SAAS,13,0.3
+Business Analyst,SAN,25,0.6
+Business Analyst,SAP,222,4.9
+Business Analyst,SAS,13,0.3
+Business Analyst,SCALA,3,0.1
+Business Analyst,SCM,16,0.4
+Business Analyst,SDK,1,0.0
+Business Analyst,SDLC,54,1.2
+Business Analyst,SEM,6,0.1
+Business Analyst,SEO,18,0.4
+Business Analyst,SMS,4,0.1
+Business Analyst,SOA,11,0.2
+Business Analyst,SOC,6,0.1
+Business Analyst,SPSS,5,0.1
+Business Analyst,SQL,335,7.4
+Business Analyst,SQL queries,20,0.4
+Business Analyst,SR,15,0.3
+Business Analyst,SSIS,10,0.2
+Business Analyst,SSRS,15,0.3
+Business Analyst,Sales,150,3.3
+Business Analyst,Sales operations,18,0.4
+Business Analyst,Sales process,13,0.3
+Business Analyst,Salesforce,121,2.7
+Business Analyst,Sap Hana,16,0.4
+Business Analyst,Scalability,10,0.2
+Business Analyst,Scheduling,40,0.9
+Business Analyst,Schema,7,0.2
+Business Analyst,Science,3,0.1
+Business Analyst,Scripting,12,0.3
+Business Analyst,Scrum,122,2.7
+Business Analyst,Selection process,2,0.0
+Business Analyst,Selenium,61,1.4
+Business Analyst,Semiconductor,3,0.1
+Business Analyst,Senior,47,1.0
+Business Analyst,Senior Analyst,51,1.1
+Business Analyst,Senior Business Analyst,73,1.6
+Business Analyst,Senior Data Analyst,2,0.0
+Business Analyst,Senior Executive,9,0.2
+Business Analyst,Senior management,16,0.4
+Business Analyst,Server,2,0.0
+Business Analyst,Service management,15,0.3
+Business Analyst,Servicenow,45,1.0
+Business Analyst,Shaping,3,0.1
+Business Analyst,Sharepoint,11,0.2
+Business Analyst,Shell scripting,9,0.2
+Business Analyst,Simulation,10,0.2
+Business Analyst,Six Sigma,19,0.4
+Business Analyst,Snowflake,8,0.2
+Business Analyst,Social media,48,1.1
+Business Analyst,Software,36,0.8
+Business Analyst,Software Development,62,1.4
+Business Analyst,Software Engineer,6,0.1
+Business Analyst,Software Engineering,5,0.1
+Business Analyst,Software Testing,127,2.8
+Business Analyst,Software design,15,0.3
+Business Analyst,Software development life cycle,42,0.9
+Business Analyst,Solution architecture,25,0.6
+Business Analyst,Solution design,45,1.0
+Business Analyst,Spark,5,0.1
+Business Analyst,Spring Boot,24,0.5
+Business Analyst,Sprint,24,0.5
+Business Analyst,Ssas,1,0.0
+Business Analyst,Staffing,10,0.2
+Business Analyst,Stakeholder Communication,13,0.3
+Business Analyst,Stakeholder Engagement,25,0.6
+Business Analyst,Stakeholder management,130,2.9
+Business Analyst,Statistical Modeling,5,0.1
+Business Analyst,Statistical analysis,4,0.1
+Business Analyst,Statistics,5,0.1
+Business Analyst,Stored procedures,21,0.5
+Business Analyst,Strategic planning,52,1.2
+Business Analyst,Strategy Consulting,25,0.6
+Business Analyst,Strong Analytical Skills,16,0.4
+Business Analyst,Subject Matter Expert,27,0.6
+Business Analyst,Supply chain,149,3.3
+Business Analyst,Supply chain management,33,0.7
+Business Analyst,System architecture,17,0.4
+Business Analyst,System design,59,1.3
+Business Analyst,System integration,32,0.7
+Business Analyst,System testing,23,0.5
+Business Analyst,T-SQL,1,0.0
+Business Analyst,TDD,7,0.2
+Business Analyst,TDS,6,0.1
+Business Analyst,Tableau,42,0.9
+Business Analyst,Talent acquisition,18,0.4
+Business Analyst,Tally,3,0.1
+Business Analyst,Taxation,11,0.2
+Business Analyst,Teaching,5,0.1
+Business Analyst,Team Management,76,1.7
+Business Analyst,Technical,17,0.4
+Business Analyst,Technical Architecture,8,0.2
+Business Analyst,Technical Documentation,15,0.3
+Business Analyst,Technical Lead,10,0.2
+Business Analyst,Technical analysis,30,0.7
+Business Analyst,Technical leadership,17,0.4
+Business Analyst,Technical support,25,0.6
+Business Analyst,Technical writing,34,0.8
+Business Analyst,Techno functional,23,0.5
+Business Analyst,Technology,18,0.4
+Business Analyst,Technology solutions,19,0.4
+Business Analyst,Telecom,30,0.7
+Business Analyst,Tensorflow,1,0.0
+Business Analyst,Teradata,1,0.0
+Business Analyst,Test cases,100,2.2
+Business Analyst,Test management,16,0.4
+Business Analyst,Test planning,30,0.7
+Business Analyst,Test scenarios,34,0.8
+Business Analyst,Test scripts,35,0.8
+Business Analyst,Testing,46,1.0
+Business Analyst,Testing tools,23,0.5
+Business Analyst,Ticketing,10,0.2
+Business Analyst,Time management,35,0.8
+Business Analyst,Tools,8,0.2
+Business Analyst,Trade,16,0.4
+Business Analyst,Trade finance,28,0.6
+Business Analyst,Training,67,1.5
+Business Analyst,Transcription,1,0.0
+Business Analyst,Transformation,17,0.4
+Business Analyst,Translation,16,0.4
+Business Analyst,Troubleshooting,116,2.6
+Business Analyst,UAT,96,2.1
+Business Analyst,UML,27,0.6
+Business Analyst,UPS,16,0.4
+Business Analyst,US Healthcare,19,0.4
+Business Analyst,Underwriting,21,0.5
+Business Analyst,Unit testing,56,1.2
+Business Analyst,Unix,31,0.7
+Business Analyst,Usage,66,1.5
+Business Analyst,Use Cases,46,1.0
+Business Analyst,User Experience,6,0.1
+Business Analyst,User Stories,140,3.1
+Business Analyst,User acceptance testing,61,1.4
+Business Analyst,Ux,27,0.6
+Business Analyst,VBA,12,0.3
+Business Analyst,VLOOKUP,11,0.2
+Business Analyst,Variance Analysis,20,0.4
+Business Analyst,Vendor Management,21,0.5
+Business Analyst,Version control,37,0.8
+Business Analyst,Vertex,2,0.0
+Business Analyst,Visio,67,1.5
+Business Analyst,Warehouse,2,0.0
+Business Analyst,Waterfall,19,0.4
+Business Analyst,Wealth management,37,0.8
+Business Analyst,Web development,14,0.3
+Business Analyst,Web services,36,0.8
+Business Analyst,Web technologies,32,0.7
+Business Analyst,Wellness,13,0.3
+Business Analyst,Windows,17,0.4
+Business Analyst,Workday,14,0.3
+Business Analyst,Workflow,123,2.7
+Business Analyst,Writing,6,0.1
+Business Analyst,XML,69,1.5
+Business Analyst,jQuery,23,0.5
+Data Analyst,.Net,3,0.1
+Data Analyst,.Net Core,2,0.0
+Data Analyst,API,4,0.1
+Data Analyst,AWS,22,0.5
+Data Analyst,Access management,1,0.0
+Data Analyst,Account management,33,0.7
+Data Analyst,Accounting,139,2.9
+Data Analyst,Accounts Payable,25,0.5
+Data Analyst,Accounts Receivable,17,0.4
+Data Analyst,Administration,116,2.5
+Data Analyst,Adobe,14,0.3
+Data Analyst,Advanced Analytics,22,0.5
+Data Analyst,Advertising,36,0.8
+Data Analyst,Aerospace,7,0.1
+Data Analyst,Agentic Ai,8,0.2
+Data Analyst,Agile,168,3.6
+Data Analyst,Agile methodology,12,0.3
+Data Analyst,Agile scrum,5,0.1
+Data Analyst,Ai,84,1.8
+Data Analyst,Ai Solutions,8,0.2
+Data Analyst,Aiml,13,0.3
+Data Analyst,Airflow,5,0.1
+Data Analyst,Algorithms,20,0.4
+Data Analyst,Amazon Redshift,7,0.1
+Data Analyst,Aml,26,0.5
+Data Analyst,Analysis,179,3.8
+Data Analyst,Analyst,22,0.5
+Data Analyst,Analytical,675,14.3
+Data Analyst,Analytical skills,98,2.1
+Data Analyst,Analytics,340,7.2
+Data Analyst,Android,1,0.0
+Data Analyst,Anti Money Laundering,14,0.3
+Data Analyst,Apache,12,0.3
+Data Analyst,Apex,1,0.0
+Data Analyst,Api Integration,3,0.1
+Data Analyst,Application development,33,0.7
+Data Analyst,Application programming,4,0.1
+Data Analyst,Application software,12,0.3
+Data Analyst,Application support,6,0.1
+Data Analyst,Architect,5,0.1
+Data Analyst,Architectural design,4,0.1
+Data Analyst,Architecture,40,0.8
+Data Analyst,Artificial Intelligence,99,2.1
+Data Analyst,Asset management,30,0.6
+Data Analyst,Assurance,40,0.8
+Data Analyst,Auditing,51,1.1
+Data Analyst,AutoCAD,19,0.4
+Data Analyst,Automation,304,6.4
+Data Analyst,Automation Testing,15,0.3
+Data Analyst,Automotive,7,0.1
+Data Analyst,Aviation,14,0.3
+Data Analyst,Aws Cloud,3,0.1
+Data Analyst,Aws Sagemaker,1,0.0
+Data Analyst,Azure,25,0.5
+Data Analyst,Azure Cloud,3,0.1
+Data Analyst,Azure Data Factory,18,0.4
+Data Analyst,Azure Data Lake,3,0.1
+Data Analyst,Azure Databricks,9,0.2
+Data Analyst,Azure Devops,5,0.1
+Data Analyst,Azure Synapse,2,0.0
+Data Analyst,B2B,14,0.3
+Data Analyst,B2B Sales,19,0.4
+Data Analyst,BPO,39,0.8
+Data Analyst,Back office,30,0.6
+Data Analyst,Backend,25,0.5
+Data Analyst,Balance Sheet,27,0.6
+Data Analyst,Banking,33,0.7
+Data Analyst,Basic,29,0.6
+Data Analyst,Bfsi,14,0.3
+Data Analyst,Bi,76,1.6
+Data Analyst,Bi Tools,23,0.5
+Data Analyst,Bidding,8,0.2
+Data Analyst,Big Data,21,0.4
+Data Analyst,Big Data Analytics,9,0.2
+Data Analyst,Big Data Technologies,1,0.0
+Data Analyst,Bigquery,13,0.3
+Data Analyst,Billing,56,1.2
+Data Analyst,Bloomberg,28,0.6
+Data Analyst,Branding,26,0.5
+Data Analyst,Brd,26,0.5
+Data Analyst,Bricks,6,0.1
+Data Analyst,Budgeting,65,1.4
+Data Analyst,Business Analytics,135,2.9
+Data Analyst,Business Consulting,9,0.2
+Data Analyst,Business Development,89,1.9
+Data Analyst,Business Intelligence Reporting,23,0.5
+Data Analyst,Business Operations,13,0.3
+Data Analyst,Business Processes,13,0.3
+Data Analyst,Business Requirement Analysis,3,0.1
+Data Analyst,Business Requirements,30,0.6
+Data Analyst,Business Rules,9,0.2
+Data Analyst,Business administration,24,0.5
+Data Analyst,Business analysis,471,10.0
+Data Analyst,Business intelligence,229,4.8
+Data Analyst,Business planning,11,0.2
+Data Analyst,Business process,54,1.1
+Data Analyst,Business solutions,19,0.4
+Data Analyst,Business strategy,33,0.7
+Data Analyst,Business transformation,11,0.2
+Data Analyst,C,36,0.8
+Data Analyst,C#,4,0.1
+Data Analyst,C++,43,0.9
+Data Analyst,CAD,7,0.1
+Data Analyst,CMS,15,0.3
+Data Analyst,CRM,35,0.7
+Data Analyst,Campaign management,20,0.4
+Data Analyst,Capital Market,27,0.6
+Data Analyst,Capital Markets,24,0.5
+Data Analyst,Career development,18,0.4
+Data Analyst,Cash flow,16,0.3
+Data Analyst,Cash management,10,0.2
+Data Analyst,Cassandra,6,0.1
+Data Analyst,Cd,4,0.1
+Data Analyst,Change management,88,1.9
+Data Analyst,Channel Sales,15,0.3
+Data Analyst,Ci/Cd,7,0.1
+Data Analyst,Claims,29,0.6
+Data Analyst,Client,8,0.2
+Data Analyst,Client management,6,0.1
+Data Analyst,Client servicing,11,0.2
+Data Analyst,Cloud,48,1.0
+Data Analyst,Cloud Platform,1,0.0
+Data Analyst,Cloud Platforms,4,0.1
+Data Analyst,Cloud Services,2,0.0
+Data Analyst,Cloud computing,23,0.5
+Data Analyst,Cloudera,4,0.1
+Data Analyst,Coaching,15,0.3
+Data Analyst,Coding,77,1.6
+Data Analyst,Cognos,9,0.2
+Data Analyst,Cold calling,8,0.2
+Data Analyst,Communication And Interpersonal Skills,13,0.3
+Data Analyst,Communication Skills,70,1.5
+Data Analyst,Competitive analysis,22,0.5
+Data Analyst,Compliance,130,2.7
+Data Analyst,Computer science,189,4.0
+Data Analyst,Computer vision,16,0.3
+Data Analyst,Conditional Formatting,36,0.8
+Data Analyst,Configuration,12,0.3
+Data Analyst,Configuration management,7,0.1
+Data Analyst,Confluence,15,0.3
+Data Analyst,Construction,7,0.1
+Data Analyst,Consulting,171,3.6
+Data Analyst,Continuous Integration,10,0.2
+Data Analyst,Continuous improvement,75,1.6
+Data Analyst,Contract management,18,0.4
+Data Analyst,Coordination,24,0.5
+Data Analyst,Core,2,0.0
+Data Analyst,Core Java,4,0.1
+Data Analyst,Corporate,3,0.1
+Data Analyst,Corporate finance,15,0.3
+Data Analyst,Costing,15,0.3
+Data Analyst,Credit Risk,18,0.4
+Data Analyst,Css,28,0.6
+Data Analyst,Customer Relationship,27,0.6
+Data Analyst,Customer engagement,30,0.6
+Data Analyst,Customer experience,15,0.3
+Data Analyst,Customer satisfaction,17,0.4
+Data Analyst,Customer service,111,2.3
+Data Analyst,Customer support,30,0.6
+Data Analyst,Cyber Security,9,0.2
+Data Analyst,DBT,3,0.1
+Data Analyst,DNS,8,0.2
+Data Analyst,Dashboards,68,1.4
+Data Analyst,Data,270,5.7
+Data Analyst,Data Analysis,2663,56.3
+Data Analyst,Data Architect,6,0.1
+Data Analyst,Data Architecture,11,0.2
+Data Analyst,Data Bricks,19,0.4
+Data Analyst,Data Build Tool,4,0.1
+Data Analyst,Data Cleansing,21,0.4
+Data Analyst,Data Engineering,22,0.5
+Data Analyst,Data Entry,32,0.7
+Data Analyst,Data Extraction,33,0.7
+Data Analyst,Data Flow,3,0.1
+Data Analyst,Data Governance,44,0.9
+Data Analyst,Data Integration,4,0.1
+Data Analyst,Data Integrity,38,0.8
+Data Analyst,Data Lake,4,0.1
+Data Analyst,Data Manipulation,18,0.4
+Data Analyst,Data Mapping,29,0.6
+Data Analyst,Data Pipeline,14,0.3
+Data Analyst,Data Pipelines,12,0.3
+Data Analyst,Data Privacy,17,0.4
+Data Analyst,Data Reporting,23,0.5
+Data Analyst,Data Science,85,1.8
+Data Analyst,Data Security,17,0.4
+Data Analyst,Data Services,7,0.1
+Data Analyst,Data Visualization,137,2.9
+Data Analyst,Data Warehouse,2,0.0
+Data Analyst,Data Warehousing,101,2.1
+Data Analyst,Data collection,104,2.2
+Data Analyst,Data management,366,7.7
+Data Analyst,Data migration,43,0.9
+Data Analyst,Data mining,97,2.1
+Data Analyst,Data modeling,145,3.1
+Data Analyst,Data processing,94,2.0
+Data Analyst,Data quality,201,4.3
+Data Analyst,Data structures,36,0.8
+Data Analyst,Data validation,98,2.1
+Data Analyst,Database,18,0.4
+Data Analyst,Database Maintenance,18,0.4
+Data Analyst,Database administration,4,0.1
+Data Analyst,Database design,24,0.5
+Data Analyst,Database management,20,0.4
+Data Analyst,Databricks,11,0.2
+Data Analyst,Databricks Engineer,1,0.0
+Data Analyst,Dataproc,2,0.0
+Data Analyst,Datastage,1,0.0
+Data Analyst,Dax,12,0.3
+Data Analyst,Db2,5,0.1
+Data Analyst,Dbms,21,0.4
+Data Analyst,Debugging,25,0.5
+Data Analyst,Deep Learning,25,0.5
+Data Analyst,Delta,3,0.1
+Data Analyst,Delta Lake,1,0.0
+Data Analyst,Demand Forecasting,11,0.2
+Data Analyst,Deployment,22,0.5
+Data Analyst,Design,28,0.6
+Data Analyst,Design development,5,0.1
+Data Analyst,Development,46,1.0
+Data Analyst,Devops,7,0.1
+Data Analyst,Diagnostics,6,0.1
+Data Analyst,Digital,23,0.5
+Data Analyst,Digital Marketing,124,2.6
+Data Analyst,Digital Transformation,4,0.1
+Data Analyst,Distribution system,3,0.1
+Data Analyst,Django,1,0.0
+Data Analyst,Docker,3,0.1
+Data Analyst,Documentation,54,1.1
+Data Analyst,Due diligence,17,0.4
+Data Analyst,E-commerce,25,0.5
+Data Analyst,EDC,1,0.0
+Data Analyst,EDI,5,0.1
+Data Analyst,ERP,148,3.1
+Data Analyst,ETL,48,1.0
+Data Analyst,ETL Testing,9,0.2
+Data Analyst,Electrical Engineering,9,0.2
+Data Analyst,Elt,2,0.0
+Data Analyst,Email marketing,33,0.7
+Data Analyst,Emerging Technologies,9,0.2
+Data Analyst,Emr,5,0.1
+Data Analyst,Engineering,17,0.4
+Data Analyst,Engineering Design,6,0.1
+Data Analyst,Engineering services,8,0.2
+Data Analyst,Enterprise applications,7,0.1
+Data Analyst,Enterprise architecture,4,0.1
+Data Analyst,Equity,17,0.4
+Data Analyst,Etl Pipelines,5,0.1
+Data Analyst,Excel,436,9.2
+Data Analyst,FMCG,14,0.3
+Data Analyst,FRD,11,0.2
+Data Analyst,Fabric,1,0.0
+Data Analyst,Factory,2,0.0
+Data Analyst,Fast Api,3,0.1
+Data Analyst,Finance,114,2.4
+Data Analyst,Financial Analysis,149,3.2
+Data Analyst,Financial Modelling,15,0.3
+Data Analyst,Financial Planning And Analysis,8,0.2
+Data Analyst,Financial planning,40,0.8
+Data Analyst,Financial reporting,86,1.8
+Data Analyst,Financial services,68,1.4
+Data Analyst,Financial statements,40,0.8
+Data Analyst,Fintech,5,0.1
+Data Analyst,Fixed income,17,0.4
+Data Analyst,Focus,24,0.5
+Data Analyst,Forecasting,127,2.7
+Data Analyst,French,8,0.2
+Data Analyst,Front end,13,0.3
+Data Analyst,Front office,18,0.4
+Data Analyst,Full Stack,1,0.0
+Data Analyst,Functional,8,0.2
+Data Analyst,Functional testing,4,0.1
+Data Analyst,GCP,38,0.8
+Data Analyst,GIS,24,0.5
+Data Analyst,GIT,20,0.4
+Data Analyst,Gaming,8,0.2
+Data Analyst,Gap analysis,63,1.3
+Data Analyst,Gcp Cloud,3,0.1
+Data Analyst,Gen,2,0.0
+Data Analyst,Gen AI,8,0.2
+Data Analyst,GenAI,6,0.1
+Data Analyst,Generation,3,0.1
+Data Analyst,Generative Ai,35,0.7
+Data Analyst,Genetics,6,0.1
+Data Analyst,Github,10,0.2
+Data Analyst,Glue,4,0.1
+Data Analyst,Google Analytics,57,1.2
+Data Analyst,Google Cloud Platforms,2,0.0
+Data Analyst,Google Sheets,32,0.7
+Data Analyst,Governance,6,0.1
+Data Analyst,Graphics,10,0.2
+Data Analyst,HIPAA,8,0.2
+Data Analyst,HP data protector,11,0.2
+Data Analyst,HR,26,0.5
+Data Analyst,HTML,57,1.2
+Data Analyst,HTTP,6,0.1
+Data Analyst,Hadoop,13,0.3
+Data Analyst,Health insurance,33,0.7
+Data Analyst,Healthcare,124,2.6
+Data Analyst,Hibernate,8,0.2
+Data Analyst,Hiring,21,0.4
+Data Analyst,Hive,21,0.4
+Data Analyst,Hlookup,54,1.1
+Data Analyst,Hospitality,16,0.3
+Data Analyst,Hrsd,25,0.5
+Data Analyst,Hypothesis Testing,7,0.1
+Data Analyst,ISO,36,0.8
+Data Analyst,IT services,24,0.5
+Data Analyst,ITSM,1,0.0
+Data Analyst,Image Processing,6,0.1
+Data Analyst,Incident management,7,0.1
+Data Analyst,Informatica,43,0.9
+Data Analyst,Information management,10,0.2
+Data Analyst,Information security,35,0.7
+Data Analyst,Information technology,57,1.2
+Data Analyst,Infrastructure,11,0.2
+Data Analyst,Innovation,10,0.2
+Data Analyst,Instrumentation,9,0.2
+Data Analyst,Insurance,22,0.5
+Data Analyst,Integration,2,0.0
+Data Analyst,Integration testing,1,0.0
+Data Analyst,Intellectual property,10,0.2
+Data Analyst,Intelligence,15,0.3
+Data Analyst,Internal Audit,26,0.5
+Data Analyst,Internship,15,0.3
+Data Analyst,Interpersonal skills,54,1.1
+Data Analyst,Interviewing,5,0.1
+Data Analyst,Investment Banking,65,1.4
+Data Analyst,Investment management,13,0.3
+Data Analyst,Issue resolution,20,0.4
+Data Analyst,JIRA,65,1.4
+Data Analyst,JSON,22,0.5
+Data Analyst,Java,17,0.4
+Data Analyst,Javascript,59,1.2
+Data Analyst,Jenkins,1,0.0
+Data Analyst,Kafka,4,0.1
+Data Analyst,Kpi,23,0.5
+Data Analyst,Kubernetes,7,0.1
+Data Analyst,LLM,15,0.3
+Data Analyst,Langchain,15,0.3
+Data Analyst,Langgraph,1,0.0
+Data Analyst,Languages,4,0.1
+Data Analyst,Large Language Model,1,0.0
+Data Analyst,Lead generation,24,0.5
+Data Analyst,Leadership,12,0.3
+Data Analyst,Legal,24,0.5
+Data Analyst,Legal compliance,5,0.1
+Data Analyst,Life Insurance,6,0.1
+Data Analyst,Life sciences,28,0.6
+Data Analyst,Linux,23,0.5
+Data Analyst,Loans,31,0.7
+Data Analyst,Logistic regression,6,0.1
+Data Analyst,Logistics,36,0.8
+Data Analyst,MATLAB,10,0.2
+Data Analyst,MDM,10,0.2
+Data Analyst,MIS,130,2.7
+Data Analyst,MIS Operations,42,0.9
+Data Analyst,MIS Preparation,26,0.5
+Data Analyst,MIS Reporting,147,3.1
+Data Analyst,MS Office,73,1.5
+Data Analyst,MVC,2,0.0
+Data Analyst,Machine,11,0.2
+Data Analyst,Machine Learning,256,5.4
+Data Analyst,Machine Learning Algorithms,3,0.1
+Data Analyst,Macros,85,1.8
+Data Analyst,Managed services,5,0.1
+Data Analyst,Management,209,4.4
+Data Analyst,Management Skills,22,0.5
+Data Analyst,Management consulting,35,0.7
+Data Analyst,Management systems,11,0.2
+Data Analyst,Manager Internal Audit,23,0.5
+Data Analyst,Manager Quality Assurance,103,2.2
+Data Analyst,Manager Quality Control,32,0.7
+Data Analyst,Manager Technology,57,1.2
+Data Analyst,Manual Testing,13,0.3
+Data Analyst,Market Data,12,0.3
+Data Analyst,Market analysis,39,0.8
+Data Analyst,Market intelligence,27,0.6
+Data Analyst,Market research,206,4.4
+Data Analyst,Market risk,15,0.3
+Data Analyst,Marketing,69,1.5
+Data Analyst,Marketing Analytics,15,0.3
+Data Analyst,Master Data,14,0.3
+Data Analyst,Master Data Management,22,0.5
+Data Analyst,Mathematics,15,0.3
+Data Analyst,Maven,2,0.0
+Data Analyst,Media,45,1.0
+Data Analyst,Medical insurance,22,0.5
+Data Analyst,Mentor,5,0.1
+Data Analyst,Metadata,36,0.8
+Data Analyst,Microservices,5,0.1
+Data Analyst,Microsoft,65,1.4
+Data Analyst,Microsoft Azure,40,0.8
+Data Analyst,Microsoft Dynamics,9,0.2
+Data Analyst,Microsoft Fabric,1,0.0
+Data Analyst,Middleware,3,0.1
+Data Analyst,Mining,22,0.5
+Data Analyst,Ml Engineer,3,0.1
+Data Analyst,Mlops,5,0.1
+Data Analyst,Model Development,6,0.1
+Data Analyst,Modeling,66,1.4
+Data Analyst,MongoDB,9,0.2
+Data Analyst,Monitoring,74,1.6
+Data Analyst,NLP,3,0.1
+Data Analyst,Natural Language Processing,75,1.6
+Data Analyst,Network security,4,0.1
+Data Analyst,Networking,60,1.3
+Data Analyst,Neural Networks,22,0.5
+Data Analyst,New Business,8,0.2
+Data Analyst,NoSQL,12,0.3
+Data Analyst,Numpy,10,0.2
+Data Analyst,OLAP,8,0.2
+Data Analyst,Oozie,5,0.1
+Data Analyst,Open source,18,0.4
+Data Analyst,Operating Systems,8,0.2
+Data Analyst,Operational Support,19,0.4
+Data Analyst,Operational excellence,34,0.7
+Data Analyst,Operations,204,4.3
+Data Analyst,Operations Management,41,0.9
+Data Analyst,Operations research,15,0.3
+Data Analyst,Oracle,128,2.7
+Data Analyst,Orchestration,10,0.2
+Data Analyst,Order management,19,0.4
+Data Analyst,Outbound,17,0.4
+Data Analyst,Outsourcing,10,0.2
+Data Analyst,PDF,30,0.6
+Data Analyst,PHP,7,0.1
+Data Analyst,PLM,8,0.2
+Data Analyst,PLSQL,19,0.4
+Data Analyst,PMP,18,0.4
+Data Analyst,PPC,30,0.6
+Data Analyst,Packaging,17,0.4
+Data Analyst,Pandas,5,0.1
+Data Analyst,Payments,7,0.1
+Data Analyst,Payroll,46,1.0
+Data Analyst,Performance management,23,0.5
+Data Analyst,Performance optimization,9,0.2
+Data Analyst,Performance testing,9,0.2
+Data Analyst,Performance tuning,44,0.9
+Data Analyst,Perl,2,0.0
+Data Analyst,Pharma,41,0.9
+Data Analyst,Pharmaceutical,15,0.3
+Data Analyst,Photoshop,15,0.3
+Data Analyst,Pipeline,4,0.1
+Data Analyst,Pivot Table,82,1.7
+Data Analyst,Plc,5,0.1
+Data Analyst,Portfolio management,20,0.4
+Data Analyst,Postgresql,24,0.5
+Data Analyst,Power BI,476,10.1
+Data Analyst,Powerpoint,32,0.7
+Data Analyst,Powershell,7,0.1
+Data Analyst,Predictive,2,0.0
+Data Analyst,Predictive Analytics,18,0.4
+Data Analyst,Predictive Modeling,30,0.6
+Data Analyst,Presales,25,0.5
+Data Analyst,Presentation Skills,53,1.1
+Data Analyst,Problem Solving,87,1.8
+Data Analyst,Process,20,0.4
+Data Analyst,Process automation,13,0.3
+Data Analyst,Process design,7,0.1
+Data Analyst,Process documentation,6,0.1
+Data Analyst,Process improvement,196,4.1
+Data Analyst,Process mapping,6,0.1
+Data Analyst,Process optimization,26,0.5
+Data Analyst,Processing,10,0.2
+Data Analyst,Procurement,86,1.8
+Data Analyst,Product Life Cycle,9,0.2
+Data Analyst,Product Strategy,8,0.2
+Data Analyst,Product design,6,0.1
+Data Analyst,Product engineering,22,0.5
+Data Analyst,Product management,62,1.3
+Data Analyst,Production,22,0.5
+Data Analyst,Production support,20,0.4
+Data Analyst,Program,5,0.1
+Data Analyst,Program Management,18,0.4
+Data Analyst,Programming,43,0.9
+Data Analyst,Project,11,0.2
+Data Analyst,Project delivery,20,0.4
+Data Analyst,Project documentation,5,0.1
+Data Analyst,Project management,431,9.1
+Data Analyst,Project planning,24,0.5
+Data Analyst,Prompt Engineering,1,0.0
+Data Analyst,Prototype,10,0.2
+Data Analyst,Publishing,26,0.5
+Data Analyst,Pubsub,1,0.0
+Data Analyst,Pyspark,24,0.5
+Data Analyst,Python,429,9.1
+Data Analyst,Python Development,2,0.0
+Data Analyst,Pytorch,1,0.0
+Data Analyst,QA,9,0.2
+Data Analyst,Quality,24,0.5
+Data Analyst,Quality Assurance,8,0.2
+Data Analyst,Quality Control,46,1.0
+Data Analyst,Quality standards,18,0.4
+Data Analyst,Query,7,0.1
+Data Analyst,Query Optimization,6,0.1
+Data Analyst,R,13,0.3
+Data Analyst,RAG,1,0.0
+Data Analyst,RCA,14,0.3
+Data Analyst,RDBMS,21,0.4
+Data Analyst,RFP,8,0.2
+Data Analyst,React,1,0.0
+Data Analyst,Reconciliation,98,2.1
+Data Analyst,Recruitment,25,0.5
+Data Analyst,Regression,10,0.2
+Data Analyst,Regression Testing,14,0.3
+Data Analyst,Regulatory Compliance,23,0.5
+Data Analyst,Regulatory Reporting,22,0.5
+Data Analyst,Reinsurance,2,0.0
+Data Analyst,Relationship building,37,0.8
+Data Analyst,Relationship management,25,0.5
+Data Analyst,Release management,3,0.1
+Data Analyst,Remediation,13,0.3
+Data Analyst,Report generation,45,1.0
+Data Analyst,Report writing,15,0.3
+Data Analyst,Reporting,63,1.3
+Data Analyst,Requirement Gathering,43,0.9
+Data Analyst,Requirements,12,0.3
+Data Analyst,Research,141,3.0
+Data Analyst,Research Analysis,37,0.8
+Data Analyst,Resource allocation,15,0.3
+Data Analyst,Resource management,16,0.3
+Data Analyst,Rest,11,0.2
+Data Analyst,Restful,1,0.0
+Data Analyst,Retail,12,0.3
+Data Analyst,Retrieval Augmented Generation,8,0.2
+Data Analyst,Risk Consulting,4,0.1
+Data Analyst,Risk Modeling,3,0.1
+Data Analyst,Risk assessment,36,0.8
+Data Analyst,Risk management,146,3.1
+Data Analyst,Root cause analysis,29,0.6
+Data Analyst,Rpa,9,0.2
+Data Analyst,S3,1,0.0
+Data Analyst,SAAS,9,0.2
+Data Analyst,SAN,12,0.3
+Data Analyst,SAP,218,4.6
+Data Analyst,SAS,74,1.6
+Data Analyst,SCALA,17,0.4
+Data Analyst,SCM,12,0.3
+Data Analyst,SDK,4,0.1
+Data Analyst,SDLC,19,0.4
+Data Analyst,SEM,20,0.4
+Data Analyst,SEO,48,1.0
+Data Analyst,SMS,10,0.2
+Data Analyst,SOA,2,0.0
+Data Analyst,SOC,3,0.1
+Data Analyst,SPSS,37,0.8
+Data Analyst,SQL,533,11.3
+Data Analyst,SQL queries,34,0.7
+Data Analyst,SR,16,0.3
+Data Analyst,SSIS,24,0.5
+Data Analyst,SSRS,10,0.2
+Data Analyst,Sales,154,3.3
+Data Analyst,Sales operations,34,0.7
+Data Analyst,Sales process,11,0.2
+Data Analyst,Salesforce,27,0.6
+Data Analyst,Sap Hana,8,0.2
+Data Analyst,Scalability,2,0.0
+Data Analyst,Scheduling,52,1.1
+Data Analyst,Schema,19,0.4
+Data Analyst,Science,14,0.3
+Data Analyst,Scikit-Learn,7,0.1
+Data Analyst,Scripting,3,0.1
+Data Analyst,Scrum,30,0.6
+Data Analyst,Selection process,6,0.1
+Data Analyst,Selenium,5,0.1
+Data Analyst,Semiconductor,4,0.1
+Data Analyst,Senior,57,1.2
+Data Analyst,Senior Analyst,64,1.4
+Data Analyst,Senior Business Analyst,15,0.3
+Data Analyst,Senior Data Analyst,31,0.7
+Data Analyst,Senior Executive,29,0.6
+Data Analyst,Senior management,16,0.3
+Data Analyst,Server,6,0.1
+Data Analyst,Service management,5,0.1
+Data Analyst,Servicenow,20,0.4
+Data Analyst,Shaping,3,0.1
+Data Analyst,Sharepoint,1,0.0
+Data Analyst,Shell scripting,8,0.2
+Data Analyst,Simulation,21,0.4
+Data Analyst,Six Sigma,11,0.2
+Data Analyst,Snowflake,27,0.6
+Data Analyst,Social media,112,2.4
+Data Analyst,Software,23,0.5
+Data Analyst,Software Development,10,0.2
+Data Analyst,Software Engineer,2,0.0
+Data Analyst,Software Engineering,5,0.1
+Data Analyst,Software Testing,36,0.8
+Data Analyst,Software design,5,0.1
+Data Analyst,Software development life cycle,7,0.1
+Data Analyst,Solution architecture,1,0.0
+Data Analyst,Solution design,8,0.2
+Data Analyst,Spark,21,0.4
+Data Analyst,Sprint,6,0.1
+Data Analyst,Ssas,13,0.3
+Data Analyst,Staffing,38,0.8
+Data Analyst,Stakeholder Communication,9,0.2
+Data Analyst,Stakeholder Engagement,19,0.4
+Data Analyst,Stakeholder management,89,1.9
+Data Analyst,Statistical Modeling,17,0.4
+Data Analyst,Statistical analysis,8,0.2
+Data Analyst,Statistics,19,0.4
+Data Analyst,Stored procedures,24,0.5
+Data Analyst,Strategic planning,57,1.2
+Data Analyst,Strategy Consulting,6,0.1
+Data Analyst,Strong Analytical Skills,21,0.4
+Data Analyst,Subject Matter Expert,16,0.3
+Data Analyst,Supply chain,116,2.5
+Data Analyst,Supply chain management,37,0.8
+Data Analyst,System architecture,4,0.1
+Data Analyst,System design,9,0.2
+Data Analyst,System integration,17,0.4
+Data Analyst,System testing,9,0.2
+Data Analyst,T-SQL,5,0.1
+Data Analyst,TDS,19,0.4
+Data Analyst,Tableau,148,3.1
+Data Analyst,Talent acquisition,30,0.6
+Data Analyst,Tally,19,0.4
+Data Analyst,Taxation,23,0.5
+Data Analyst,Teaching,15,0.3
+Data Analyst,Team Management,104,2.2
+Data Analyst,Technical,13,0.3
+Data Analyst,Technical Documentation,8,0.2
+Data Analyst,Technical Lead,6,0.1
+Data Analyst,Technical analysis,17,0.4
+Data Analyst,Technical leadership,5,0.1
+Data Analyst,Technical support,24,0.5
+Data Analyst,Technical writing,8,0.2
+Data Analyst,Techno functional,5,0.1
+Data Analyst,Technology,4,0.1
+Data Analyst,Technology solutions,8,0.2
+Data Analyst,Telecom,17,0.4
+Data Analyst,Tensorflow,9,0.2
+Data Analyst,Teradata,8,0.2
+Data Analyst,Terraform,1,0.0
+Data Analyst,Test cases,22,0.5
+Data Analyst,Test management,10,0.2
+Data Analyst,Test planning,3,0.1
+Data Analyst,Test scenarios,7,0.1
+Data Analyst,Test scripts,13,0.3
+Data Analyst,Testing,12,0.3
+Data Analyst,Testing tools,8,0.2
+Data Analyst,Ticketing,20,0.4
+Data Analyst,Time Series Analysis,1,0.0
+Data Analyst,Time management,32,0.7
+Data Analyst,Tools,9,0.2
+Data Analyst,Trade,11,0.2
+Data Analyst,Trade finance,4,0.1
+Data Analyst,Training,89,1.9
+Data Analyst,Transcription,5,0.1
+Data Analyst,Transformation,2,0.0
+Data Analyst,Translation,6,0.1
+Data Analyst,Troubleshooting,84,1.8
+Data Analyst,UAT,30,0.6
+Data Analyst,UML,6,0.1
+Data Analyst,UPS,6,0.1
+Data Analyst,US Healthcare,14,0.3
+Data Analyst,Underwriting,14,0.3
+Data Analyst,Unit testing,10,0.2
+Data Analyst,Unix,17,0.4
+Data Analyst,Usage,54,1.1
+Data Analyst,Use Cases,18,0.4
+Data Analyst,User Experience,10,0.2
+Data Analyst,User Stories,42,0.9
+Data Analyst,User acceptance testing,13,0.3
+Data Analyst,Ux,12,0.3
+Data Analyst,VBA,18,0.4
+Data Analyst,VLOOKUP,131,2.8
+Data Analyst,Variance Analysis,30,0.6
+Data Analyst,Vendor Management,26,0.5
+Data Analyst,Version control,14,0.3
+Data Analyst,Vertex,5,0.1
+Data Analyst,Visio,15,0.3
+Data Analyst,Warehouse,17,0.4
+Data Analyst,Waterfall,6,0.1
+Data Analyst,Wealth management,12,0.3
+Data Analyst,Web development,14,0.3
+Data Analyst,Web services,20,0.4
+Data Analyst,Web technologies,8,0.2
+Data Analyst,Wellness,19,0.4
+Data Analyst,Windows,11,0.2
+Data Analyst,Workday,16,0.3
+Data Analyst,Workflow,92,1.9
+Data Analyst,Writing,10,0.2
+Data Analyst,XML,38,0.8
+Data Analyst,jQuery,14,0.3
+Data Engineer,.Net,9,0.5
+Data Engineer,.Net Core,5,0.3
+Data Engineer,ADF,15,0.8
+Data Engineer,API,9,0.5
+Data Engineer,AWS,143,7.4
+Data Engineer,Access management,5,0.3
+Data Engineer,Account management,1,0.1
+Data Engineer,Accounting,11,0.6
+Data Engineer,Accounts Payable,1,0.1
+Data Engineer,Accounts Receivable,1,0.1
+Data Engineer,Administration,15,0.8
+Data Engineer,Adobe,14,0.7
+Data Engineer,Advanced Analytics,9,0.5
+Data Engineer,Advertising,2,0.1
+Data Engineer,Aerospace,7,0.4
+Data Engineer,Agentic Ai,10,0.5
+Data Engineer,Agile,127,6.6
+Data Engineer,Agile development,6,0.3
+Data Engineer,Agile methodology,4,0.2
+Data Engineer,Agile scrum,4,0.2
+Data Engineer,Ai,44,2.3
+Data Engineer,Ai Engineer,2,0.1
+Data Engineer,Ai Solutions,5,0.3
+Data Engineer,Aiml,4,0.2
+Data Engineer,Airflow,57,3.0
+Data Engineer,Algorithms,6,0.3
+Data Engineer,Amazon Redshift,21,1.1
+Data Engineer,Aml,1,0.1
+Data Engineer,Analysis,6,0.3
+Data Engineer,Analytical,152,7.9
+Data Engineer,Analytical skills,17,0.9
+Data Engineer,Analytics,154,8.0
+Data Engineer,Android,3,0.2
+Data Engineer,Angular,8,0.4
+Data Engineer,Apache,58,3.0
+Data Engineer,Apex,1,0.1
+Data Engineer,Api Integration,6,0.3
+Data Engineer,Application development,33,1.7
+Data Engineer,Application programming,4,0.2
+Data Engineer,Application support,7,0.4
+Data Engineer,Architect,6,0.3
+Data Engineer,Architectural design,4,0.2
+Data Engineer,Architecture,67,3.5
+Data Engineer,Artificial Intelligence,25,1.3
+Data Engineer,Asset management,6,0.3
+Data Engineer,Assurance,5,0.3
+Data Engineer,Auditing,3,0.2
+Data Engineer,AutoCAD,17,0.9
+Data Engineer,Automation,198,10.3
+Data Engineer,Automation Testing,8,0.4
+Data Engineer,Automotive,8,0.4
+Data Engineer,Aviation,6,0.3
+Data Engineer,Aws Cloud,1,0.1
+Data Engineer,Aws Glue,17,0.9
+Data Engineer,Aws Sagemaker,1,0.1
+Data Engineer,Azure,48,2.5
+Data Engineer,Azure Cloud,13,0.7
+Data Engineer,Azure Data Factory,70,3.6
+Data Engineer,Azure Data Lake,11,0.6
+Data Engineer,Azure Databricks,54,2.8
+Data Engineer,Azure Devops,13,0.7
+Data Engineer,Azure Synapse,13,0.7
+Data Engineer,B2B,2,0.1
+Data Engineer,Backend,58,3.0
+Data Engineer,Banking,4,0.2
+Data Engineer,Basic,7,0.4
+Data Engineer,Bfsi,2,0.1
+Data Engineer,Bi,14,0.7
+Data Engineer,Bi Tools,3,0.2
+Data Engineer,Big Data,118,6.1
+Data Engineer,Big Data Analytics,7,0.4
+Data Engineer,Big Data Technologies,15,0.8
+Data Engineer,Bigquery,66,3.4
+Data Engineer,Billing,18,0.9
+Data Engineer,Bloomberg,3,0.2
+Data Engineer,Bricks,32,1.7
+Data Engineer,Budgeting,11,0.6
+Data Engineer,Business Analytics,4,0.2
+Data Engineer,Business Development,7,0.4
+Data Engineer,Business Processes,2,0.1
+Data Engineer,Business Requirements,1,0.1
+Data Engineer,Business Rules,12,0.6
+Data Engineer,Business analysis,16,0.8
+Data Engineer,Business intelligence,65,3.4
+Data Engineer,Business planning,3,0.2
+Data Engineer,Business process,18,0.9
+Data Engineer,Business solutions,6,0.3
+Data Engineer,Business strategy,2,0.1
+Data Engineer,Business transformation,1,0.1
+Data Engineer,C,13,0.7
+Data Engineer,C#,12,0.6
+Data Engineer,C++,24,1.2
+Data Engineer,CAD,8,0.4
+Data Engineer,CMS,4,0.2
+Data Engineer,CRM,6,0.3
+Data Engineer,Campaign management,2,0.1
+Data Engineer,Capital Market,2,0.1
+Data Engineer,Capital Markets,5,0.3
+Data Engineer,Career development,2,0.1
+Data Engineer,Cash management,2,0.1
+Data Engineer,Cassandra,10,0.5
+Data Engineer,Cd,2,0.1
+Data Engineer,Change management,29,1.5
+Data Engineer,Channel Sales,1,0.1
+Data Engineer,Chatbot,2,0.1
+Data Engineer,Ci/Cd,22,1.1
+Data Engineer,Claims,2,0.1
+Data Engineer,Client management,1,0.1
+Data Engineer,Cloud,138,7.2
+Data Engineer,Cloud Platform,15,0.8
+Data Engineer,Cloud Platforms,9,0.5
+Data Engineer,Cloud Services,7,0.4
+Data Engineer,Cloud computing,25,1.3
+Data Engineer,Cloudera,6,0.3
+Data Engineer,Coaching,3,0.2
+Data Engineer,Coding,109,5.7
+Data Engineer,Cognos,3,0.2
+Data Engineer,Communication And Interpersonal Skills,1,0.1
+Data Engineer,Communication Skills,15,0.8
+Data Engineer,Compliance,30,1.6
+Data Engineer,Computer science,147,7.6
+Data Engineer,Computer vision,4,0.2
+Data Engineer,Configuration,2,0.1
+Data Engineer,Configuration management,8,0.4
+Data Engineer,Confluence,2,0.1
+Data Engineer,Construction,1,0.1
+Data Engineer,Consulting,67,3.5
+Data Engineer,Continuous Integration,20,1.0
+Data Engineer,Continuous improvement,20,1.0
+Data Engineer,Coordination,2,0.1
+Data Engineer,Core,7,0.4
+Data Engineer,Core Java,10,0.5
+Data Engineer,Corporate,1,0.1
+Data Engineer,Corporate finance,1,0.1
+Data Engineer,Costing,4,0.2
+Data Engineer,Credit Risk,1,0.1
+Data Engineer,Css,11,0.6
+Data Engineer,Customer Relationship,1,0.1
+Data Engineer,Customer engagement,11,0.6
+Data Engineer,Customer experience,2,0.1
+Data Engineer,Customer satisfaction,7,0.4
+Data Engineer,Customer service,7,0.4
+Data Engineer,Customer support,3,0.2
+Data Engineer,Cyber Security,2,0.1
+Data Engineer,DBT,17,0.9
+Data Engineer,DNS,6,0.3
+Data Engineer,Dashboards,1,0.1
+Data Engineer,Data,305,15.9
+Data Engineer,Data Analysis,69,3.6
+Data Engineer,Data Architect,8,0.4
+Data Engineer,Data Architecture,31,1.6
+Data Engineer,Data Bricks,60,3.1
+Data Engineer,Data Build Tool,14,0.7
+Data Engineer,Data Cleansing,5,0.3
+Data Engineer,Data Engineering,249,13.0
+Data Engineer,Data Entry,1,0.1
+Data Engineer,Data Extraction,4,0.2
+Data Engineer,Data Flow,16,0.8
+Data Engineer,Data Governance,47,2.4
+Data Engineer,Data Integration,33,1.7
+Data Engineer,Data Integrity,12,0.6
+Data Engineer,Data Lake,15,0.8
+Data Engineer,Data Manipulation,2,0.1
+Data Engineer,Data Mapping,7,0.4
+Data Engineer,Data Pipeline,35,1.8
+Data Engineer,Data Pipelines,26,1.4
+Data Engineer,Data Privacy,4,0.2
+Data Engineer,Data Reporting,1,0.1
+Data Engineer,Data Science,27,1.4
+Data Engineer,Data Security,18,0.9
+Data Engineer,Data Services,17,0.9
+Data Engineer,Data Visualization,20,1.0
+Data Engineer,Data Warehouse,6,0.3
+Data Engineer,Data Warehousing,129,6.7
+Data Engineer,Data collection,8,0.4
+Data Engineer,Data management,108,5.6
+Data Engineer,Data migration,50,2.6
+Data Engineer,Data mining,10,0.5
+Data Engineer,Data modeling,198,10.3
+Data Engineer,Data processing,99,5.2
+Data Engineer,Data quality,167,8.7
+Data Engineer,Data structures,47,2.4
+Data Engineer,Data validation,33,1.7
+Data Engineer,Database,15,0.8
+Data Engineer,Database administration,11,0.6
+Data Engineer,Database design,38,2.0
+Data Engineer,Database management,7,0.4
+Data Engineer,Databricks,28,1.5
+Data Engineer,Databricks Engineer,6,0.3
+Data Engineer,Datafactory,8,0.4
+Data Engineer,Dataproc,17,0.9
+Data Engineer,Datastage,15,0.8
+Data Engineer,Dax,2,0.1
+Data Engineer,Db2,7,0.4
+Data Engineer,Dbms,11,0.6
+Data Engineer,Debugging,48,2.5
+Data Engineer,Deep Learning,4,0.2
+Data Engineer,Delta,9,0.5
+Data Engineer,Delta Lake,11,0.6
+Data Engineer,Demand Forecasting,1,0.1
+Data Engineer,Deployment,19,1.0
+Data Engineer,Design,24,1.2
+Data Engineer,Design development,3,0.2
+Data Engineer,Development,57,3.0
+Data Engineer,Devops,24,1.2
+Data Engineer,Diagnostics,5,0.3
+Data Engineer,Digital,4,0.2
+Data Engineer,Digital Marketing,15,0.8
+Data Engineer,Digital Transformation,2,0.1
+Data Engineer,Disaster recovery,16,0.8
+Data Engineer,Distribution system,19,1.0
+Data Engineer,Django,11,0.6
+Data Engineer,Docker,12,0.6
+Data Engineer,Documentation,5,0.3
+Data Engineer,Downstream,7,0.4
+Data Engineer,Due diligence,1,0.1
+Data Engineer,E-commerce,6,0.3
+Data Engineer,EDI,10,0.5
+Data Engineer,ERP,44,2.3
+Data Engineer,ETL,108,5.6
+Data Engineer,ETL Testing,12,0.6
+Data Engineer,Electrical Engineering,6,0.3
+Data Engineer,Elt,14,0.7
+Data Engineer,Email marketing,4,0.2
+Data Engineer,Emerging Technologies,3,0.2
+Data Engineer,Emr,8,0.4
+Data Engineer,Engineering,60,3.1
+Data Engineer,Engineering Design,1,0.1
+Data Engineer,Engineering services,2,0.1
+Data Engineer,Enterprise applications,26,1.4
+Data Engineer,Enterprise architecture,12,0.6
+Data Engineer,Equity,2,0.1
+Data Engineer,Etl Pipelines,9,0.5
+Data Engineer,Excel,9,0.5
+Data Engineer,Fabric,12,0.6
+Data Engineer,Factory,8,0.4
+Data Engineer,Fast Api,2,0.1
+Data Engineer,Finance,18,0.9
+Data Engineer,Financial Analysis,1,0.1
+Data Engineer,Financial Planning And Analysis,2,0.1
+Data Engineer,Financial planning,11,0.6
+Data Engineer,Financial reporting,3,0.2
+Data Engineer,Financial services,26,1.4
+Data Engineer,Fixed income,1,0.1
+Data Engineer,Focus,7,0.4
+Data Engineer,Forecasting,14,0.7
+Data Engineer,French,2,0.1
+Data Engineer,Front end,25,1.3
+Data Engineer,Front office,1,0.1
+Data Engineer,Full Stack,8,0.4
+Data Engineer,Fullstack Development,4,0.2
+Data Engineer,Functional,5,0.3
+Data Engineer,Functional testing,10,0.5
+Data Engineer,GCP,144,7.5
+Data Engineer,GIS,7,0.4
+Data Engineer,GIT,64,3.3
+Data Engineer,Gaming,10,0.5
+Data Engineer,Gap analysis,3,0.2
+Data Engineer,Gcp Cloud,18,0.9
+Data Engineer,Gen,1,0.1
+Data Engineer,Gen AI,3,0.2
+Data Engineer,GenAI,3,0.2
+Data Engineer,Generative Ai,15,0.8
+Data Engineer,Genetics,5,0.3
+Data Engineer,Github,17,0.9
+Data Engineer,Glue,30,1.6
+Data Engineer,Google Analytics,3,0.2
+Data Engineer,Google Cloud Platforms,12,0.6
+Data Engineer,Governance,4,0.2
+Data Engineer,HIPAA,6,0.3
+Data Engineer,HP data protector,3,0.2
+Data Engineer,HR,5,0.3
+Data Engineer,HTML,40,2.1
+Data Engineer,HTTP,13,0.7
+Data Engineer,Hadoop,57,3.0
+Data Engineer,Health insurance,4,0.2
+Data Engineer,Healthcare,48,2.5
+Data Engineer,Hibernate,20,1.0
+Data Engineer,Hiring,4,0.2
+Data Engineer,Hive,59,3.1
+Data Engineer,Hospitality,3,0.2
+Data Engineer,Hrsd,1,0.1
+Data Engineer,ISO,6,0.3
+Data Engineer,IT services,18,0.9
+Data Engineer,ITSM,2,0.1
+Data Engineer,Image Processing,1,0.1
+Data Engineer,Incident management,8,0.4
+Data Engineer,Informatica,70,3.6
+Data Engineer,Information management,2,0.1
+Data Engineer,Information retrieval,1,0.1
+Data Engineer,Information security,10,0.5
+Data Engineer,Information technology,46,2.4
+Data Engineer,Infrastructure,18,0.9
+Data Engineer,Instrumentation,2,0.1
+Data Engineer,Insurance,5,0.3
+Data Engineer,Integration,17,0.9
+Data Engineer,Integration testing,9,0.5
+Data Engineer,Intellectual property,1,0.1
+Data Engineer,Intelligence,5,0.3
+Data Engineer,Internal Audit,1,0.1
+Data Engineer,Internship,3,0.2
+Data Engineer,Interpersonal skills,9,0.5
+Data Engineer,Interviewing,4,0.2
+Data Engineer,Investment Banking,4,0.2
+Data Engineer,Investment management,1,0.1
+Data Engineer,Issue resolution,6,0.3
+Data Engineer,JIRA,26,1.4
+Data Engineer,JSON,36,1.9
+Data Engineer,Java,50,2.6
+Data Engineer,Javascript,63,3.3
+Data Engineer,Jenkins,11,0.6
+Data Engineer,Kafka,28,1.5
+Data Engineer,Kubernetes,21,1.1
+Data Engineer,LLM,13,0.7
+Data Engineer,Langchain,1,0.1
+Data Engineer,Languages,1,0.1
+Data Engineer,Large Language Model,2,0.1
+Data Engineer,Lead generation,3,0.2
+Data Engineer,Leadership,3,0.2
+Data Engineer,Legal compliance,1,0.1
+Data Engineer,Life Insurance,1,0.1
+Data Engineer,Life sciences,10,0.5
+Data Engineer,Linux,81,4.2
+Data Engineer,Loans,1,0.1
+Data Engineer,Logistics,2,0.1
+Data Engineer,MATLAB,1,0.1
+Data Engineer,MDM,7,0.4
+Data Engineer,MIS,5,0.3
+Data Engineer,MIS Preparation,1,0.1
+Data Engineer,MIS Reporting,2,0.1
+Data Engineer,MS Office,2,0.1
+Data Engineer,MVC,8,0.4
+Data Engineer,Machine,1,0.1
+Data Engineer,Machine Learning,34,1.8
+Data Engineer,Macros,6,0.3
+Data Engineer,Managed services,7,0.4
+Data Engineer,Management,36,1.9
+Data Engineer,Management consulting,3,0.2
+Data Engineer,Management systems,6,0.3
+Data Engineer,Manager Internal Audit,1,0.1
+Data Engineer,Manager Quality Assurance,35,1.8
+Data Engineer,Manager Quality Control,9,0.5
+Data Engineer,Manager Technology,23,1.2
+Data Engineer,Manual Testing,5,0.3
+Data Engineer,Market Data,5,0.3
+Data Engineer,Market intelligence,1,0.1
+Data Engineer,Market research,3,0.2
+Data Engineer,Marketing,5,0.3
+Data Engineer,Marketing Analytics,1,0.1
+Data Engineer,Master Data,6,0.3
+Data Engineer,Master Data Management,15,0.8
+Data Engineer,Mathematics,2,0.1
+Data Engineer,Maven,16,0.8
+Data Engineer,Media,1,0.1
+Data Engineer,Medical insurance,9,0.5
+Data Engineer,Mentor,5,0.3
+Data Engineer,Metadata,52,2.7
+Data Engineer,Microservices,13,0.7
+Data Engineer,Microsoft,64,3.3
+Data Engineer,Microsoft Azure,77,4.0
+Data Engineer,Microsoft Dynamics,7,0.4
+Data Engineer,Microsoft Fabric,18,0.9
+Data Engineer,Middleware,14,0.7
+Data Engineer,Mining,3,0.2
+Data Engineer,Mlops,4,0.2
+Data Engineer,Model Development,3,0.2
+Data Engineer,Modeling,29,1.5
+Data Engineer,MongoDB,20,1.0
+Data Engineer,Monitoring,58,3.0
+Data Engineer,NLP,1,0.1
+Data Engineer,Natural Language Processing,4,0.2
+Data Engineer,Network security,3,0.2
+Data Engineer,Networking,51,2.7
+Data Engineer,Neural Networks,2,0.1
+Data Engineer,New Business,1,0.1
+Data Engineer,NoSQL,43,2.2
+Data Engineer,Numpy,3,0.2
+Data Engineer,OLAP,19,1.0
+Data Engineer,Oozie,2,0.1
+Data Engineer,Open source,18,0.9
+Data Engineer,Opencv,1,0.1
+Data Engineer,Operating Systems,3,0.2
+Data Engineer,Operational Support,1,0.1
+Data Engineer,Operational excellence,5,0.3
+Data Engineer,Operations,32,1.7
+Data Engineer,Operations research,4,0.2
+Data Engineer,Oracle,109,5.7
+Data Engineer,Orchestration,39,2.0
+Data Engineer,Outbound,3,0.2
+Data Engineer,Outsourcing,5,0.3
+Data Engineer,PDF,11,0.6
+Data Engineer,PHP,9,0.5
+Data Engineer,PLM,4,0.2
+Data Engineer,PLSQL,27,1.4
+Data Engineer,PMP,2,0.1
+Data Engineer,PPC,1,0.1
+Data Engineer,Packaging,3,0.2
+Data Engineer,Pandas,3,0.2
+Data Engineer,Payments,1,0.1
+Data Engineer,Payroll,3,0.2
+Data Engineer,Performance management,5,0.3
+Data Engineer,Performance optimization,11,0.6
+Data Engineer,Performance testing,13,0.7
+Data Engineer,Performance tuning,109,5.7
+Data Engineer,Perl,9,0.5
+Data Engineer,Pharma,10,0.5
+Data Engineer,Pharmaceutical,2,0.1
+Data Engineer,Photoshop,1,0.1
+Data Engineer,Pipeline,12,0.6
+Data Engineer,Plc,6,0.3
+Data Engineer,Portfolio management,3,0.2
+Data Engineer,Postgresql,62,3.2
+Data Engineer,Power BI,60,3.1
+Data Engineer,Powerpoint,1,0.1
+Data Engineer,Powershell,12,0.6
+Data Engineer,Predictive,1,0.1
+Data Engineer,Predictive Analytics,1,0.1
+Data Engineer,Predictive Modeling,2,0.1
+Data Engineer,Presales,13,0.7
+Data Engineer,Presentation Skills,2,0.1
+Data Engineer,Problem Solving,4,0.2
+Data Engineer,Process,10,0.5
+Data Engineer,Process automation,3,0.2
+Data Engineer,Process design,1,0.1
+Data Engineer,Process documentation,2,0.1
+Data Engineer,Process improvement,8,0.4
+Data Engineer,Process mapping,2,0.1
+Data Engineer,Processing,8,0.4
+Data Engineer,Procurement,11,0.6
+Data Engineer,Product engineering,15,0.8
+Data Engineer,Product management,19,1.0
+Data Engineer,Production,4,0.2
+Data Engineer,Production support,22,1.1
+Data Engineer,Program,5,0.3
+Data Engineer,Programming,28,1.5
+Data Engineer,Project,3,0.2
+Data Engineer,Project delivery,6,0.3
+Data Engineer,Project documentation,2,0.1
+Data Engineer,Project management,55,2.9
+Data Engineer,Project planning,4,0.2
+Data Engineer,Prompt Engineering,1,0.1
+Data Engineer,Prototype,4,0.2
+Data Engineer,Publishing,9,0.5
+Data Engineer,Pubsub,19,1.0
+Data Engineer,Pyspark,195,10.1
+Data Engineer,Python,334,17.4
+Data Engineer,Python Development,3,0.2
+Data Engineer,Pytorch,2,0.1
+Data Engineer,QA,13,0.7
+Data Engineer,Quality,4,0.2
+Data Engineer,Quality Assurance,4,0.2
+Data Engineer,Quality standards,4,0.2
+Data Engineer,Query,10,0.5
+Data Engineer,Query Optimization,19,1.0
+Data Engineer,R,4,0.2
+Data Engineer,RAG,3,0.2
+Data Engineer,RCA,1,0.1
+Data Engineer,RDBMS,51,2.7
+Data Engineer,RFP,5,0.3
+Data Engineer,React,7,0.4
+Data Engineer,React.Js,8,0.4
+Data Engineer,Reconciliation,20,1.0
+Data Engineer,Recruitment,8,0.4
+Data Engineer,Redshift Aws,8,0.4
+Data Engineer,Regression,1,0.1
+Data Engineer,Regression Testing,14,0.7
+Data Engineer,Regulatory Compliance,5,0.3
+Data Engineer,Regulatory Reporting,1,0.1
+Data Engineer,Relationship building,4,0.2
+Data Engineer,Release management,4,0.2
+Data Engineer,Remediation,3,0.2
+Data Engineer,Report generation,2,0.1
+Data Engineer,Reporting,6,0.3
+Data Engineer,Research,9,0.5
+Data Engineer,Resource allocation,1,0.1
+Data Engineer,Resource management,2,0.1
+Data Engineer,Rest,20,1.0
+Data Engineer,Restful,5,0.3
+Data Engineer,Retail,7,0.4
+Data Engineer,Retrieval Augmented Generation,4,0.2
+Data Engineer,Risk assessment,5,0.3
+Data Engineer,Risk management,18,0.9
+Data Engineer,Root cause analysis,7,0.4
+Data Engineer,S3,11,0.6
+Data Engineer,SAAS,2,0.1
+Data Engineer,SAN,12,0.6
+Data Engineer,SAP,76,4.0
+Data Engineer,SAS,6,0.3
+Data Engineer,SCALA,122,6.3
+Data Engineer,SCM,1,0.1
+Data Engineer,SDK,6,0.3
+Data Engineer,SDLC,12,0.6
+Data Engineer,SEM,3,0.2
+Data Engineer,SEO,4,0.2
+Data Engineer,SMS,6,0.3
+Data Engineer,SOA,11,0.6
+Data Engineer,SOC,6,0.3
+Data Engineer,SQL,500,26.0
+Data Engineer,SQL queries,13,0.7
+Data Engineer,SR,4,0.2
+Data Engineer,SSIS,36,1.9
+Data Engineer,SSRS,11,0.6
+Data Engineer,Sales,18,0.9
+Data Engineer,Sales operations,3,0.2
+Data Engineer,Sales process,2,0.1
+Data Engineer,Salesforce,13,0.7
+Data Engineer,Sap Hana,11,0.6
+Data Engineer,Scalability,10,0.5
+Data Engineer,Scheduling,18,0.9
+Data Engineer,Schema,42,2.2
+Data Engineer,Science,1,0.1
+Data Engineer,Scikit-Learn,1,0.1
+Data Engineer,Scripting,9,0.5
+Data Engineer,Scrum,22,1.1
+Data Engineer,Selection process,2,0.1
+Data Engineer,Selenium,9,0.5
+Data Engineer,Semiconductor,4,0.2
+Data Engineer,Senior,17,0.9
+Data Engineer,Senior Analyst,2,0.1
+Data Engineer,Senior Executive,2,0.1
+Data Engineer,Server,12,0.6
+Data Engineer,Service management,2,0.1
+Data Engineer,Servicenow,8,0.4
+Data Engineer,Shaping,1,0.1
+Data Engineer,Sharepoint,10,0.5
+Data Engineer,Shell scripting,20,1.0
+Data Engineer,Simulation,5,0.3
+Data Engineer,Six Sigma,1,0.1
+Data Engineer,Snowflake,101,5.3
+Data Engineer,Social media,19,1.0
+Data Engineer,Software,22,1.1
+Data Engineer,Software Development,18,0.9
+Data Engineer,Software Engineer,3,0.2
+Data Engineer,Software Engineering,6,0.3
+Data Engineer,Software Testing,20,1.0
+Data Engineer,Software design,11,0.6
+Data Engineer,Software development life cycle,11,0.6
+Data Engineer,Solution architecture,15,0.8
+Data Engineer,Solution design,5,0.3
+Data Engineer,Spark,127,6.6
+Data Engineer,Spring Boot,10,0.5
+Data Engineer,Sprint,4,0.2
+Data Engineer,Ssas,6,0.3
+Data Engineer,Staffing,9,0.5
+Data Engineer,Stakeholder Communication,2,0.1
+Data Engineer,Stakeholder Engagement,2,0.1
+Data Engineer,Stakeholder management,18,0.9
+Data Engineer,Statistical Modeling,4,0.2
+Data Engineer,Statistical analysis,2,0.1
+Data Engineer,Statistics,2,0.1
+Data Engineer,Stored procedures,38,2.0
+Data Engineer,Strategic planning,5,0.3
+Data Engineer,Subject Matter Expert,6,0.3
+Data Engineer,Supply chain,27,1.4
+Data Engineer,Supply chain management,9,0.5
+Data Engineer,System architecture,16,0.8
+Data Engineer,System design,18,0.9
+Data Engineer,System integration,15,0.8
+Data Engineer,System testing,4,0.2
+Data Engineer,T-SQL,10,0.5
+Data Engineer,TDD,4,0.2
+Data Engineer,TDS,2,0.1
+Data Engineer,Tableau,19,1.0
+Data Engineer,Talent acquisition,5,0.3
+Data Engineer,Tally,2,0.1
+Data Engineer,Taxation,2,0.1
+Data Engineer,Teaching,1,0.1
+Data Engineer,Team Management,5,0.3
+Data Engineer,Technical,14,0.7
+Data Engineer,Technical Architecture,5,0.3
+Data Engineer,Technical Documentation,4,0.2
+Data Engineer,Technical Lead,3,0.2
+Data Engineer,Technical analysis,1,0.1
+Data Engineer,Technical leadership,10,0.5
+Data Engineer,Technical support,14,0.7
+Data Engineer,Technical writing,2,0.1
+Data Engineer,Techno functional,2,0.1
+Data Engineer,Technology solutions,1,0.1
+Data Engineer,Telecom,6,0.3
+Data Engineer,Tensorflow,4,0.2
+Data Engineer,Teradata,13,0.7
+Data Engineer,Terraform,10,0.5
+Data Engineer,Test cases,19,1.0
+Data Engineer,Test management,2,0.1
+Data Engineer,Test planning,3,0.2
+Data Engineer,Test scenarios,1,0.1
+Data Engineer,Test scripts,7,0.4
+Data Engineer,Testing,12,0.6
+Data Engineer,Testing tools,5,0.3
+Data Engineer,Ticketing,6,0.3
+Data Engineer,Time Series Analysis,1,0.1
+Data Engineer,Time management,3,0.2
+Data Engineer,Tools,17,0.9
+Data Engineer,Training,7,0.4
+Data Engineer,Transcription,1,0.1
+Data Engineer,Transformation,2,0.1
+Data Engineer,Translation,5,0.3
+Data Engineer,Troubleshooting,84,4.4
+Data Engineer,UAT,2,0.1
+Data Engineer,UML,4,0.2
+Data Engineer,UPS,4,0.2
+Data Engineer,US Healthcare,4,0.2
+Data Engineer,Underwriting,1,0.1
+Data Engineer,Unit testing,27,1.4
+Data Engineer,Unix,53,2.8
+Data Engineer,Usage,21,1.1
+Data Engineer,Use Cases,6,0.3
+Data Engineer,User Experience,9,0.5
+Data Engineer,User Stories,2,0.1
+Data Engineer,Ux,1,0.1
+Data Engineer,Variance Analysis,1,0.1
+Data Engineer,Version control,45,2.3
+Data Engineer,Vertex,1,0.1
+Data Engineer,Visio,2,0.1
+Data Engineer,Warehouse,16,0.8
+Data Engineer,Waterfall,1,0.1
+Data Engineer,Wealth management,1,0.1
+Data Engineer,Web development,20,1.0
+Data Engineer,Web services,16,0.8
+Data Engineer,Web technologies,10,0.5
+Data Engineer,Wellness,5,0.3
+Data Engineer,Windows,23,1.2
+Data Engineer,Workday,3,0.2
+Data Engineer,Workflow,40,2.1
+Data Engineer,XML,42,2.2
+Data Engineer,jQuery,12,0.6
+Data Scientist,.Net,8,0.1
+Data Scientist,.Net Core,1,0.0
+Data Scientist,ADF,19,0.3
+Data Scientist,API,20,0.3
+Data Scientist,AWS,428,6.6
+Data Scientist,Access management,13,0.2
+Data Scientist,Account management,3,0.0
+Data Scientist,Accounting,14,0.2
+Data Scientist,Accounts Payable,2,0.0
+Data Scientist,Accounts Receivable,4,0.1
+Data Scientist,Administration,34,0.5
+Data Scientist,Adobe,21,0.3
+Data Scientist,Advanced Analytics,72,1.1
+Data Scientist,Advertising,7,0.1
+Data Scientist,Aerospace,18,0.3
+Data Scientist,Agentic Ai,85,1.3
+Data Scientist,Agile,361,5.6
+Data Scientist,Agile development,7,0.1
+Data Scientist,Agile methodology,15,0.2
+Data Scientist,Agile scrum,11,0.2
+Data Scientist,Ai,254,3.9
+Data Scientist,Ai Engineer,6,0.1
+Data Scientist,Ai Solutions,28,0.4
+Data Scientist,Aiml,89,1.4
+Data Scientist,Airflow,189,2.9
+Data Scientist,Algorithms,130,2.0
+Data Scientist,Amazon Redshift,57,0.9
+Data Scientist,Aml,3,0.0
+Data Scientist,Analysis,87,1.3
+Data Scientist,Analyst,8,0.1
+Data Scientist,Analytical,765,11.9
+Data Scientist,Analytical skills,66,1.0
+Data Scientist,Analytics,720,11.2
+Data Scientist,Android,1,0.0
+Data Scientist,Angular,6,0.1
+Data Scientist,Anti Money Laundering,8,0.1
+Data Scientist,Apache,166,2.6
+Data Scientist,Apex,1,0.0
+Data Scientist,Api Integration,7,0.1
+Data Scientist,Application development,88,1.4
+Data Scientist,Application programming,6,0.1
+Data Scientist,Application software,7,0.1
+Data Scientist,Application support,2,0.0
+Data Scientist,Architect,20,0.3
+Data Scientist,Architectural design,19,0.3
+Data Scientist,Architecture,200,3.1
+Data Scientist,Artificial Intelligence,527,8.2
+Data Scientist,Asset management,18,0.3
+Data Scientist,Assurance,30,0.5
+Data Scientist,Auditing,13,0.2
+Data Scientist,AutoCAD,8,0.1
+Data Scientist,Automation,588,9.1
+Data Scientist,Automation Testing,19,0.3
+Data Scientist,Automotive,30,0.5
+Data Scientist,Aviation,13,0.2
+Data Scientist,Aws Cloud,15,0.2
+Data Scientist,Aws Glue,61,0.9
+Data Scientist,Aws Sagemaker,17,0.3
+Data Scientist,Azure,170,2.6
+Data Scientist,Azure Cloud,51,0.8
+Data Scientist,Azure Data Factory,248,3.8
+Data Scientist,Azure Data Lake,71,1.1
+Data Scientist,Azure Databricks,219,3.4
+Data Scientist,Azure Devops,18,0.3
+Data Scientist,Azure Synapse,56,0.9
+Data Scientist,B2B,6,0.1
+Data Scientist,B2B Sales,5,0.1
+Data Scientist,BPO,6,0.1
+Data Scientist,Back office,7,0.1
+Data Scientist,Backend,133,2.1
+Data Scientist,Balance Sheet,5,0.1
+Data Scientist,Banking,14,0.2
+Data Scientist,Basic,15,0.2
+Data Scientist,Bfsi,29,0.4
+Data Scientist,Bi,61,0.9
+Data Scientist,Bi Tools,17,0.3
+Data Scientist,Bidding,6,0.1
+Data Scientist,Big Data,231,3.6
+Data Scientist,Big Data Analytics,12,0.2
+Data Scientist,Big Data Technologies,33,0.5
+Data Scientist,Bigquery,197,3.1
+Data Scientist,Billing,21,0.3
+Data Scientist,Bloomberg,4,0.1
+Data Scientist,Brd,13,0.2
+Data Scientist,Bricks,75,1.2
+Data Scientist,Budgeting,23,0.4
+Data Scientist,Business Analytics,64,1.0
+Data Scientist,Business Consulting,5,0.1
+Data Scientist,Business Development,15,0.2
+Data Scientist,Business Intelligence Reporting,6,0.1
+Data Scientist,Business Operations,5,0.1
+Data Scientist,Business Processes,10,0.2
+Data Scientist,Business Requirement Analysis,6,0.1
+Data Scientist,Business Requirements,17,0.3
+Data Scientist,Business Rules,9,0.1
+Data Scientist,Business administration,8,0.1
+Data Scientist,Business analysis,208,3.2
+Data Scientist,Business intelligence,240,3.7
+Data Scientist,Business planning,7,0.1
+Data Scientist,Business process,49,0.8
+Data Scientist,Business solutions,45,0.7
+Data Scientist,Business strategy,28,0.4
+Data Scientist,Business transformation,16,0.2
+Data Scientist,C,27,0.4
+Data Scientist,C#,15,0.2
+Data Scientist,C++,87,1.3
+Data Scientist,CAD,6,0.1
+Data Scientist,CMS,6,0.1
+Data Scientist,CRM,35,0.5
+Data Scientist,Campaign management,3,0.0
+Data Scientist,Capital Market,3,0.0
+Data Scientist,Capital Markets,8,0.1
+Data Scientist,Career development,14,0.2
+Data Scientist,Cash flow,5,0.1
+Data Scientist,Cassandra,15,0.2
+Data Scientist,Cd,29,0.4
+Data Scientist,Change management,42,0.7
+Data Scientist,Channel Sales,2,0.0
+Data Scientist,Chatbot,10,0.2
+Data Scientist,Ci/Cd,50,0.8
+Data Scientist,Claims,37,0.6
+Data Scientist,Client,6,0.1
+Data Scientist,Client management,5,0.1
+Data Scientist,Client servicing,4,0.1
+Data Scientist,Cloud,325,5.0
+Data Scientist,Cloud Platform,32,0.5
+Data Scientist,Cloud Platforms,33,0.5
+Data Scientist,Cloud Services,40,0.6
+Data Scientist,Cloud computing,58,0.9
+Data Scientist,Cloudera,47,0.7
+Data Scientist,Coaching,18,0.3
+Data Scientist,Coding,257,4.0
+Data Scientist,Cognos,10,0.2
+Data Scientist,Cold calling,3,0.0
+Data Scientist,Communication And Interpersonal Skills,4,0.1
+Data Scientist,Communication Skills,30,0.5
+Data Scientist,Competitive analysis,9,0.1
+Data Scientist,Compliance,110,1.7
+Data Scientist,Computer science,633,9.8
+Data Scientist,Computer vision,104,1.6
+Data Scientist,Conditional Formatting,1,0.0
+Data Scientist,Configuration,17,0.3
+Data Scientist,Configuration management,5,0.1
+Data Scientist,Confluence,12,0.2
+Data Scientist,Construction,2,0.0
+Data Scientist,Consulting,215,3.3
+Data Scientist,Continuous Integration,58,0.9
+Data Scientist,Continuous improvement,90,1.4
+Data Scientist,Contract management,3,0.0
+Data Scientist,Coordination,2,0.0
+Data Scientist,Core,1,0.0
+Data Scientist,Core Java,7,0.1
+Data Scientist,Corporate,9,0.1
+Data Scientist,Corporate finance,7,0.1
+Data Scientist,Costing,2,0.0
+Data Scientist,Credit Risk,12,0.2
+Data Scientist,Css,15,0.2
+Data Scientist,Customer Relationship,1,0.0
+Data Scientist,Customer engagement,18,0.3
+Data Scientist,Customer experience,15,0.2
+Data Scientist,Customer satisfaction,7,0.1
+Data Scientist,Customer service,36,0.6
+Data Scientist,Customer support,13,0.2
+Data Scientist,Cyber Security,6,0.1
+Data Scientist,DBT,24,0.4
+Data Scientist,DNS,19,0.3
+Data Scientist,Dashboards,24,0.4
+Data Scientist,Data,959,14.9
+Data Scientist,Data Analysis,1061,16.4
+Data Scientist,Data Architect,25,0.4
+Data Scientist,Data Architecture,48,0.7
+Data Scientist,Data Bricks,212,3.3
+Data Scientist,Data Build Tool,33,0.5
+Data Scientist,Data Cleansing,22,0.3
+Data Scientist,Data Engineering,773,12.0
+Data Scientist,Data Entry,5,0.1
+Data Scientist,Data Extraction,16,0.2
+Data Scientist,Data Flow,46,0.7
+Data Scientist,Data Governance,142,2.2
+Data Scientist,Data Integration,16,0.2
+Data Scientist,Data Integrity,51,0.8
+Data Scientist,Data Lake,55,0.9
+Data Scientist,Data Manipulation,29,0.4
+Data Scientist,Data Mapping,5,0.1
+Data Scientist,Data Pipeline,101,1.6
+Data Scientist,Data Pipelines,74,1.1
+Data Scientist,Data Privacy,21,0.3
+Data Scientist,Data Reporting,7,0.1
+Data Scientist,Data Science,638,9.9
+Data Scientist,Data Security,48,0.7
+Data Scientist,Data Services,29,0.4
+Data Scientist,Data Visualization,197,3.1
+Data Scientist,Data Warehouse,17,0.3
+Data Scientist,Data Warehousing,328,5.1
+Data Scientist,Data collection,97,1.5
+Data Scientist,Data management,258,4.0
+Data Scientist,Data migration,65,1.0
+Data Scientist,Data mining,182,2.8
+Data Scientist,Data modeling,505,7.8
+Data Scientist,Data processing,374,5.8
+Data Scientist,Data quality,543,8.4
+Data Scientist,Data structures,140,2.2
+Data Scientist,Data validation,97,1.5
+Data Scientist,Database,39,0.6
+Data Scientist,Database Maintenance,19,0.3
+Data Scientist,Database administration,12,0.2
+Data Scientist,Database design,77,1.2
+Data Scientist,Database management,5,0.1
+Data Scientist,Databricks,121,1.9
+Data Scientist,Databricks Engineer,30,0.5
+Data Scientist,Datafactory,25,0.4
+Data Scientist,Dataproc,52,0.8
+Data Scientist,Datastage,32,0.5
+Data Scientist,Dax,14,0.2
+Data Scientist,Db2,14,0.2
+Data Scientist,Dbms,21,0.3
+Data Scientist,Debugging,89,1.4
+Data Scientist,Deep Learning,240,3.7
+Data Scientist,Delta,31,0.5
+Data Scientist,Delta Lake,21,0.3
+Data Scientist,Demand Forecasting,31,0.5
+Data Scientist,Deployment,98,1.5
+Data Scientist,Design,19,0.3
+Data Scientist,Design development,18,0.3
+Data Scientist,Development,87,1.3
+Data Scientist,Devops,96,1.5
+Data Scientist,Diagnostics,12,0.2
+Data Scientist,Digital,4,0.1
+Data Scientist,Digital Marketing,18,0.3
+Data Scientist,Digital Transformation,8,0.1
+Data Scientist,Disaster recovery,14,0.2
+Data Scientist,Distribution system,51,0.8
+Data Scientist,Django,26,0.4
+Data Scientist,Docker,47,0.7
+Data Scientist,Documentation,24,0.4
+Data Scientist,Downstream,15,0.2
+Data Scientist,Due diligence,5,0.1
+Data Scientist,E-commerce,24,0.4
+Data Scientist,EDC,2,0.0
+Data Scientist,EDI,4,0.1
+Data Scientist,ERP,85,1.3
+Data Scientist,ETL,250,3.9
+Data Scientist,ETL Testing,10,0.2
+Data Scientist,Electrical Engineering,2,0.0
+Data Scientist,Elt,29,0.4
+Data Scientist,Emerging Technologies,6,0.1
+Data Scientist,Emr,23,0.4
+Data Scientist,Engineering,177,2.7
+Data Scientist,Engineering Design,7,0.1
+Data Scientist,Engineering services,10,0.2
+Data Scientist,Enterprise applications,33,0.5
+Data Scientist,Enterprise architecture,16,0.2
+Data Scientist,Equity,11,0.2
+Data Scientist,Etl Pipelines,38,0.6
+Data Scientist,Excel,118,1.8
+Data Scientist,FMCG,16,0.2
+Data Scientist,FRD,9,0.1
+Data Scientist,Fabric,40,0.6
+Data Scientist,Factory,58,0.9
+Data Scientist,Fast Api,15,0.2
+Data Scientist,Finance,47,0.7
+Data Scientist,Financial Analysis,34,0.5
+Data Scientist,Financial Modelling,6,0.1
+Data Scientist,Financial Planning And Analysis,4,0.1
+Data Scientist,Financial planning,16,0.2
+Data Scientist,Financial reporting,15,0.2
+Data Scientist,Financial services,90,1.4
+Data Scientist,Financial statements,7,0.1
+Data Scientist,Fintech,12,0.2
+Data Scientist,Fixed income,4,0.1
+Data Scientist,Focus,34,0.5
+Data Scientist,Forecasting,142,2.2
+Data Scientist,French,10,0.2
+Data Scientist,Front end,51,0.8
+Data Scientist,Front office,1,0.0
+Data Scientist,Full Stack,9,0.1
+Data Scientist,Fullstack Development,7,0.1
+Data Scientist,Functional,5,0.1
+Data Scientist,Functional testing,4,0.1
+Data Scientist,GCP,589,9.1
+Data Scientist,GIS,15,0.2
+Data Scientist,GIT,177,2.7
+Data Scientist,Gaming,13,0.2
+Data Scientist,Gap analysis,33,0.5
+Data Scientist,Gcp Cloud,17,0.3
+Data Scientist,Gen,26,0.4
+Data Scientist,Gen AI,33,0.5
+Data Scientist,GenAI,22,0.3
+Data Scientist,Generation,21,0.3
+Data Scientist,Generative Ai,187,2.9
+Data Scientist,Genetics,27,0.4
+Data Scientist,Genrative Ai,15,0.2
+Data Scientist,Github,87,1.3
+Data Scientist,Glue,53,0.8
+Data Scientist,Google Analytics,14,0.2
+Data Scientist,Google Cloud Platforms,26,0.4
+Data Scientist,Google Sheets,1,0.0
+Data Scientist,Governance,17,0.3
+Data Scientist,Graphics,1,0.0
+Data Scientist,HIPAA,17,0.3
+Data Scientist,HP data protector,16,0.2
+Data Scientist,HR,19,0.3
+Data Scientist,HTML,61,0.9
+Data Scientist,HTTP,25,0.4
+Data Scientist,Hadoop,138,2.1
+Data Scientist,Health insurance,30,0.5
+Data Scientist,Healthcare,189,2.9
+Data Scientist,Hibernate,11,0.2
+Data Scientist,Hiring,15,0.2
+Data Scientist,Hive,202,3.1
+Data Scientist,Hlookup,6,0.1
+Data Scientist,Hospitality,4,0.1
+Data Scientist,Hrsd,4,0.1
+Data Scientist,Hypothesis Testing,29,0.4
+Data Scientist,ISO,11,0.2
+Data Scientist,IT services,73,1.1
+Data Scientist,ITSM,1,0.0
+Data Scientist,Image Processing,22,0.3
+Data Scientist,Incident management,12,0.2
+Data Scientist,Informatica,104,1.6
+Data Scientist,Information management,6,0.1
+Data Scientist,Information retrieval,18,0.3
+Data Scientist,Information security,22,0.3
+Data Scientist,Information technology,139,2.2
+Data Scientist,Infrastructure,48,0.7
+Data Scientist,Innovation,5,0.1
+Data Scientist,Instrumentation,7,0.1
+Data Scientist,Insurance,15,0.2
+Data Scientist,Integration,13,0.2
+Data Scientist,Integration testing,4,0.1
+Data Scientist,Intellectual property,8,0.1
+Data Scientist,Intelligence,59,0.9
+Data Scientist,Internal Audit,1,0.0
+Data Scientist,Internship,15,0.2
+Data Scientist,Interpersonal skills,28,0.4
+Data Scientist,Interviewing,37,0.6
+Data Scientist,Investment Banking,13,0.2
+Data Scientist,Investment management,2,0.0
+Data Scientist,Issue resolution,3,0.0
+Data Scientist,JIRA,77,1.2
+Data Scientist,JSON,45,0.7
+Data Scientist,Java,101,1.6
+Data Scientist,Javascript,95,1.5
+Data Scientist,Jenkins,5,0.1
+Data Scientist,Kafka,64,1.0
+Data Scientist,Kpi,4,0.1
+Data Scientist,Kubernetes,68,1.1
+Data Scientist,LLM,119,1.8
+Data Scientist,Langchain,62,1.0
+Data Scientist,Langgraph,22,0.3
+Data Scientist,Languages,43,0.7
+Data Scientist,Large Language Model,37,0.6
+Data Scientist,Lead generation,6,0.1
+Data Scientist,Leadership,10,0.2
+Data Scientist,Legal,8,0.1
+Data Scientist,Legal compliance,4,0.1
+Data Scientist,Life Insurance,2,0.0
+Data Scientist,Life sciences,32,0.5
+Data Scientist,Linux,107,1.7
+Data Scientist,Loans,16,0.2
+Data Scientist,Logistic regression,43,0.7
+Data Scientist,Logistics,10,0.2
+Data Scientist,MATLAB,16,0.2
+Data Scientist,MDM,12,0.2
+Data Scientist,MIS,41,0.6
+Data Scientist,MIS Reporting,4,0.1
+Data Scientist,MS Office,20,0.3
+Data Scientist,MVC,8,0.1
+Data Scientist,Machine,136,2.1
+Data Scientist,Machine Learning,1571,24.3
+Data Scientist,Machine Learning Algorithms,15,0.2
+Data Scientist,Macros,34,0.5
+Data Scientist,Managed services,13,0.2
+Data Scientist,Management,148,2.3
+Data Scientist,Management Skills,6,0.1
+Data Scientist,Management consulting,30,0.5
+Data Scientist,Management systems,3,0.0
+Data Scientist,Manager Internal Audit,2,0.0
+Data Scientist,Manager Quality Assurance,79,1.2
+Data Scientist,Manager Quality Control,25,0.4
+Data Scientist,Manager Technology,73,1.1
+Data Scientist,Manual Testing,7,0.1
+Data Scientist,Market Data,11,0.2
+Data Scientist,Market analysis,3,0.0
+Data Scientist,Market intelligence,7,0.1
+Data Scientist,Market research,50,0.8
+Data Scientist,Marketing,20,0.3
+Data Scientist,Marketing Analytics,10,0.2
+Data Scientist,Master Data,14,0.2
+Data Scientist,Master Data Management,13,0.2
+Data Scientist,Mathematics,49,0.8
+Data Scientist,Maven,11,0.2
+Data Scientist,Media,1,0.0
+Data Scientist,Medical insurance,26,0.4
+Data Scientist,Mentor,11,0.2
+Data Scientist,Metadata,131,2.0
+Data Scientist,Microservices,30,0.5
+Data Scientist,Microsoft,185,2.9
+Data Scientist,Microsoft Azure,289,4.5
+Data Scientist,Microsoft Dynamics,5,0.1
+Data Scientist,Microsoft Fabric,47,0.7
+Data Scientist,Middleware,8,0.1
+Data Scientist,Mining,23,0.4
+Data Scientist,Ml Engineer,14,0.2
+Data Scientist,Mlops,43,0.7
+Data Scientist,Model Development,38,0.6
+Data Scientist,Modeling,155,2.4
+Data Scientist,MongoDB,54,0.8
+Data Scientist,Monitoring,294,4.6
+Data Scientist,NLP,33,0.5
+Data Scientist,Natural Language Processing,405,6.3
+Data Scientist,Network security,10,0.2
+Data Scientist,Networking,68,1.1
+Data Scientist,Neural Networks,112,1.7
+Data Scientist,New Business,1,0.0
+Data Scientist,NoSQL,107,1.7
+Data Scientist,Node.Js,8,0.1
+Data Scientist,Numpy,58,0.9
+Data Scientist,OLAP,28,0.4
+Data Scientist,Oozie,25,0.4
+Data Scientist,Open source,122,1.9
+Data Scientist,Opencv,14,0.2
+Data Scientist,Operating Systems,1,0.0
+Data Scientist,Operational Support,6,0.1
+Data Scientist,Operational excellence,32,0.5
+Data Scientist,Operations,156,2.4
+Data Scientist,Operations research,36,0.6
+Data Scientist,Oracle,136,2.1
+Data Scientist,Orchestration,142,2.2
+Data Scientist,Order management,2,0.0
+Data Scientist,Outbound,3,0.0
+Data Scientist,Outsourcing,12,0.2
+Data Scientist,PDF,35,0.5
+Data Scientist,PHP,27,0.4
+Data Scientist,PLM,3,0.0
+Data Scientist,PLSQL,34,0.5
+Data Scientist,PMP,7,0.1
+Data Scientist,PPC,3,0.0
+Data Scientist,Packaging,23,0.4
+Data Scientist,Pandas,36,0.6
+Data Scientist,Payments,1,0.0
+Data Scientist,Payroll,16,0.2
+Data Scientist,Performance management,21,0.3
+Data Scientist,Performance optimization,28,0.4
+Data Scientist,Performance testing,10,0.2
+Data Scientist,Performance tuning,188,2.9
+Data Scientist,Perl,16,0.2
+Data Scientist,Pharma,53,0.8
+Data Scientist,Pharmaceutical,10,0.2
+Data Scientist,Photoshop,12,0.2
+Data Scientist,Pipeline,30,0.5
+Data Scientist,Pivot Table,9,0.1
+Data Scientist,Plc,2,0.0
+Data Scientist,Portfolio management,9,0.1
+Data Scientist,Postgresql,155,2.4
+Data Scientist,Power BI,360,5.6
+Data Scientist,Powerpoint,13,0.2
+Data Scientist,Powershell,10,0.2
+Data Scientist,Predictive,60,0.9
+Data Scientist,Predictive Analytics,51,0.8
+Data Scientist,Predictive Modeling,136,2.1
+Data Scientist,Presales,46,0.7
+Data Scientist,Presentation Skills,28,0.4
+Data Scientist,Problem Solving,65,1.0
+Data Scientist,Process,39,0.6
+Data Scientist,Process automation,17,0.3
+Data Scientist,Process design,6,0.1
+Data Scientist,Process documentation,1,0.0
+Data Scientist,Process improvement,70,1.1
+Data Scientist,Process mapping,13,0.2
+Data Scientist,Process optimization,12,0.2
+Data Scientist,Processing,25,0.4
+Data Scientist,Procurement,23,0.4
+Data Scientist,Product Life Cycle,6,0.1
+Data Scientist,Product Strategy,3,0.0
+Data Scientist,Product design,12,0.2
+Data Scientist,Product engineering,72,1.1
+Data Scientist,Product management,74,1.1
+Data Scientist,Production,6,0.1
+Data Scientist,Production support,25,0.4
+Data Scientist,Program,18,0.3
+Data Scientist,Program Management,3,0.0
+Data Scientist,Programming,161,2.5
+Data Scientist,Project,7,0.1
+Data Scientist,Project delivery,33,0.5
+Data Scientist,Project documentation,5,0.1
+Data Scientist,Project management,206,3.2
+Data Scientist,Project planning,23,0.4
+Data Scientist,Prompt Engineering,10,0.2
+Data Scientist,Prototype,59,0.9
+Data Scientist,Publishing,26,0.4
+Data Scientist,Pubsub,32,0.5
+Data Scientist,Pyspark,561,8.7
+Data Scientist,Python,1806,28.0
+Data Scientist,Python Development,12,0.2
+Data Scientist,Pytorch,64,1.0
+Data Scientist,QA,14,0.2
+Data Scientist,Quality,15,0.2
+Data Scientist,Quality Assurance,6,0.1
+Data Scientist,Quality Control,2,0.0
+Data Scientist,Quality standards,6,0.1
+Data Scientist,Query,39,0.6
+Data Scientist,Query Optimization,20,0.3
+Data Scientist,R,36,0.6
+Data Scientist,RAG,61,0.9
+Data Scientist,RCA,8,0.1
+Data Scientist,RDBMS,62,1.0
+Data Scientist,RFP,3,0.0
+Data Scientist,React,8,0.1
+Data Scientist,React.Js,14,0.2
+Data Scientist,Reconciliation,46,0.7
+Data Scientist,Recruitment,25,0.4
+Data Scientist,Redshift Aws,26,0.4
+Data Scientist,Regression,36,0.6
+Data Scientist,Regression Testing,11,0.2
+Data Scientist,Regulatory Compliance,6,0.1
+Data Scientist,Regulatory Reporting,9,0.1
+Data Scientist,Reinsurance,5,0.1
+Data Scientist,Relationship building,10,0.2
+Data Scientist,Relationship management,5,0.1
+Data Scientist,Release management,5,0.1
+Data Scientist,Remediation,8,0.1
+Data Scientist,Report generation,4,0.1
+Data Scientist,Report writing,9,0.1
+Data Scientist,Reporting,18,0.3
+Data Scientist,Requirement Gathering,25,0.4
+Data Scientist,Requirements,14,0.2
+Data Scientist,Research,73,1.1
+Data Scientist,Research Analysis,1,0.0
+Data Scientist,Resource allocation,13,0.2
+Data Scientist,Resource management,7,0.1
+Data Scientist,Rest,33,0.5
+Data Scientist,Restful,7,0.1
+Data Scientist,Retail,20,0.3
+Data Scientist,Retrieval Augmented Generation,53,0.8
+Data Scientist,Risk Consulting,1,0.0
+Data Scientist,Risk Modeling,24,0.4
+Data Scientist,Risk assessment,19,0.3
+Data Scientist,Risk management,64,1.0
+Data Scientist,Robotics,4,0.1
+Data Scientist,Root cause analysis,24,0.4
+Data Scientist,Rpa,3,0.0
+Data Scientist,S3,42,0.7
+Data Scientist,SAAS,12,0.2
+Data Scientist,SAN,28,0.4
+Data Scientist,SAP,109,1.7
+Data Scientist,SAS,78,1.2
+Data Scientist,SCALA,259,4.0
+Data Scientist,SCM,4,0.1
+Data Scientist,SDK,12,0.2
+Data Scientist,SDLC,35,0.5
+Data Scientist,SEM,2,0.0
+Data Scientist,SEO,7,0.1
+Data Scientist,SMS,2,0.0
+Data Scientist,SOA,6,0.1
+Data Scientist,SOC,19,0.3
+Data Scientist,SPSS,24,0.4
+Data Scientist,SQL,1479,22.9
+Data Scientist,SQL queries,42,0.7
+Data Scientist,SR,19,0.3
+Data Scientist,SSIS,65,1.0
+Data Scientist,SSRS,20,0.3
+Data Scientist,Sales,45,0.7
+Data Scientist,Sales operations,5,0.1
+Data Scientist,Sales process,3,0.0
+Data Scientist,Salesforce,20,0.3
+Data Scientist,Sap Hana,7,0.1
+Data Scientist,Scalability,34,0.5
+Data Scientist,Scheduling,75,1.2
+Data Scientist,Schema,110,1.7
+Data Scientist,Science,95,1.5
+Data Scientist,Scikit-Learn,52,0.8
+Data Scientist,Scripting,20,0.3
+Data Scientist,Scrum,57,0.9
+Data Scientist,Selection process,3,0.0
+Data Scientist,Selenium,31,0.5
+Data Scientist,Semiconductor,8,0.1
+Data Scientist,Senior,91,1.4
+Data Scientist,Senior Analyst,37,0.6
+Data Scientist,Senior Business Analyst,1,0.0
+Data Scientist,Senior Data Analyst,5,0.1
+Data Scientist,Senior Executive,3,0.0
+Data Scientist,Senior management,3,0.0
+Data Scientist,Server,10,0.2
+Data Scientist,Service management,5,0.1
+Data Scientist,Servicenow,4,0.1
+Data Scientist,Shaping,8,0.1
+Data Scientist,Sharepoint,2,0.0
+Data Scientist,Shell scripting,39,0.6
+Data Scientist,Simulation,25,0.4
+Data Scientist,Six Sigma,5,0.1
+Data Scientist,Snowflake,235,3.6
+Data Scientist,Social media,29,0.4
+Data Scientist,Software,15,0.2
+Data Scientist,Software Development,28,0.4
+Data Scientist,Software Engineer,9,0.1
+Data Scientist,Software Engineering,12,0.2
+Data Scientist,Software Testing,31,0.5
+Data Scientist,Software design,14,0.2
+Data Scientist,Software development life cycle,35,0.5
+Data Scientist,Solution architecture,25,0.4
+Data Scientist,Solution design,20,0.3
+Data Scientist,Spark,283,4.4
+Data Scientist,Spring Boot,7,0.1
+Data Scientist,Sprint,9,0.1
+Data Scientist,Ssas,23,0.4
+Data Scientist,Staffing,24,0.4
+Data Scientist,Stakeholder Communication,6,0.1
+Data Scientist,Stakeholder Engagement,13,0.2
+Data Scientist,Stakeholder management,83,1.3
+Data Scientist,Statistical Modeling,87,1.3
+Data Scientist,Statistical analysis,40,0.6
+Data Scientist,Statistics,79,1.2
+Data Scientist,Stored procedures,44,0.7
+Data Scientist,Strategic planning,21,0.3
+Data Scientist,Strategy Consulting,2,0.0
+Data Scientist,Strong Analytical Skills,17,0.3
+Data Scientist,Subject Matter Expert,20,0.3
+Data Scientist,Supply chain,100,1.5
+Data Scientist,Supply chain management,15,0.2
+Data Scientist,System architecture,18,0.3
+Data Scientist,System design,54,0.8
+Data Scientist,System integration,21,0.3
+Data Scientist,System testing,2,0.0
+Data Scientist,T-SQL,16,0.2
+Data Scientist,TDD,9,0.1
+Data Scientist,Tableau,117,1.8
+Data Scientist,Talent acquisition,22,0.3
+Data Scientist,Tally,1,0.0
+Data Scientist,Taxation,2,0.0
+Data Scientist,Teaching,8,0.1
+Data Scientist,Team Management,24,0.4
+Data Scientist,Technical,15,0.2
+Data Scientist,Technical Architecture,10,0.2
+Data Scientist,Technical Documentation,6,0.1
+Data Scientist,Technical Lead,8,0.1
+Data Scientist,Technical analysis,2,0.0
+Data Scientist,Technical leadership,29,0.4
+Data Scientist,Technical support,20,0.3
+Data Scientist,Technical writing,10,0.2
+Data Scientist,Techno functional,1,0.0
+Data Scientist,Technology,11,0.2
+Data Scientist,Technology solutions,8,0.1
+Data Scientist,Telecom,13,0.2
+Data Scientist,Tensorflow,120,1.9
+Data Scientist,Teradata,26,0.4
+Data Scientist,Terraform,19,0.3
+Data Scientist,Test cases,21,0.3
+Data Scientist,Test management,5,0.1
+Data Scientist,Test planning,1,0.0
+Data Scientist,Test scenarios,2,0.0
+Data Scientist,Test scripts,12,0.2
+Data Scientist,Testing,29,0.4
+Data Scientist,Testing tools,12,0.2
+Data Scientist,Ticketing,2,0.0
+Data Scientist,Time Series Analysis,25,0.4
+Data Scientist,Time management,18,0.3
+Data Scientist,Tools,28,0.4
+Data Scientist,Trade,3,0.0
+Data Scientist,Trade finance,2,0.0
+Data Scientist,Training,72,1.1
+Data Scientist,Transcription,2,0.0
+Data Scientist,Transformation,2,0.0
+Data Scientist,Translation,18,0.3
+Data Scientist,Troubleshooting,157,2.4
+Data Scientist,UAT,13,0.2
+Data Scientist,UML,4,0.1
+Data Scientist,UPS,7,0.1
+Data Scientist,US Healthcare,14,0.2
+Data Scientist,Underwriting,18,0.3
+Data Scientist,Unit testing,23,0.4
+Data Scientist,Unix,74,1.1
+Data Scientist,Usage,86,1.3
+Data Scientist,Use Cases,24,0.4
+Data Scientist,User Experience,6,0.1
+Data Scientist,User Stories,24,0.4
+Data Scientist,User acceptance testing,13,0.2
+Data Scientist,Ux,6,0.1
+Data Scientist,VBA,9,0.1
+Data Scientist,VLOOKUP,12,0.2
+Data Scientist,Variance Analysis,6,0.1
+Data Scientist,Vendor Management,7,0.1
+Data Scientist,Version control,158,2.4
+Data Scientist,Vertex,12,0.2
+Data Scientist,Visio,11,0.2
+Data Scientist,Warehouse,29,0.4
+Data Scientist,Waterfall,4,0.1
+Data Scientist,Wealth management,7,0.1
+Data Scientist,Web development,21,0.3
+Data Scientist,Web services,27,0.4
+Data Scientist,Web technologies,24,0.4
+Data Scientist,Wellness,23,0.4
+Data Scientist,Windows,24,0.4
+Data Scientist,Workday,9,0.1
+Data Scientist,Workflow,145,2.2
+Data Scientist,Writing,10,0.2
+Data Scientist,XML,35,0.5
+Data Scientist,jQuery,18,0.3
+Machine Learning Engineer,.Net,8,0.2
+Machine Learning Engineer,.Net Core,13,0.3
+Machine Learning Engineer,ADF,1,0.0
+Machine Learning Engineer,API,21,0.5
+Machine Learning Engineer,AWS,154,3.8
+Machine Learning Engineer,Access management,9,0.2
+Machine Learning Engineer,Account management,18,0.4
+Machine Learning Engineer,Accounting,21,0.5
+Machine Learning Engineer,Accounts Payable,2,0.0
+Machine Learning Engineer,Accounts Receivable,6,0.1
+Machine Learning Engineer,Administration,39,1.0
+Machine Learning Engineer,Adobe,26,0.6
+Machine Learning Engineer,Advanced Analytics,22,0.5
+Machine Learning Engineer,Advertising,2,0.0
+Machine Learning Engineer,Aerospace,44,1.1
+Machine Learning Engineer,Agentic Ai,128,3.2
+Machine Learning Engineer,Agile,191,4.8
+Machine Learning Engineer,Agile development,7,0.2
+Machine Learning Engineer,Agile methodology,3,0.1
+Machine Learning Engineer,Agile scrum,3,0.1
+Machine Learning Engineer,Ai,232,5.8
+Machine Learning Engineer,Ai Engineer,26,0.6
+Machine Learning Engineer,Ai Solutions,50,1.2
+Machine Learning Engineer,Aiml,123,3.1
+Machine Learning Engineer,Airflow,39,1.0
+Machine Learning Engineer,Algorithms,112,2.8
+Machine Learning Engineer,Amazon Redshift,6,0.1
+Machine Learning Engineer,Analysis,16,0.4
+Machine Learning Engineer,Analyst,2,0.0
+Machine Learning Engineer,Analytical,230,5.7
+Machine Learning Engineer,Analytical skills,28,0.7
+Machine Learning Engineer,Analytics,182,4.5
+Machine Learning Engineer,Android,18,0.4
+Machine Learning Engineer,Angular,15,0.4
+Machine Learning Engineer,Anti Money Laundering,2,0.0
+Machine Learning Engineer,Apache,30,0.7
+Machine Learning Engineer,Api Integration,20,0.5
+Machine Learning Engineer,Application development,61,1.5
+Machine Learning Engineer,Application programming,10,0.2
+Machine Learning Engineer,Application software,9,0.2
+Machine Learning Engineer,Application support,11,0.3
+Machine Learning Engineer,Architect,13,0.3
+Machine Learning Engineer,Architectural design,9,0.2
+Machine Learning Engineer,Architecture,156,3.9
+Machine Learning Engineer,Artificial Intelligence,1357,33.9
+Machine Learning Engineer,Asset management,10,0.2
+Machine Learning Engineer,Assurance,5,0.1
+Machine Learning Engineer,Auditing,6,0.1
+Machine Learning Engineer,AutoCAD,18,0.4
+Machine Learning Engineer,Automation,427,10.7
+Machine Learning Engineer,Automation Testing,22,0.5
+Machine Learning Engineer,Automotive,16,0.4
+Machine Learning Engineer,Aviation,36,0.9
+Machine Learning Engineer,Aws Cloud,6,0.1
+Machine Learning Engineer,Aws Glue,1,0.0
+Machine Learning Engineer,Aws Sagemaker,19,0.5
+Machine Learning Engineer,Azure,58,1.4
+Machine Learning Engineer,Azure Cloud,13,0.3
+Machine Learning Engineer,Azure Data Factory,23,0.6
+Machine Learning Engineer,Azure Data Lake,18,0.4
+Machine Learning Engineer,Azure Databricks,29,0.7
+Machine Learning Engineer,Azure Devops,11,0.3
+Machine Learning Engineer,Azure Synapse,7,0.2
+Machine Learning Engineer,B2B,5,0.1
+Machine Learning Engineer,B2B Sales,7,0.2
+Machine Learning Engineer,BPO,3,0.1
+Machine Learning Engineer,Back office,1,0.0
+Machine Learning Engineer,Backend,214,5.3
+Machine Learning Engineer,Balance Sheet,1,0.0
+Machine Learning Engineer,Banking,12,0.3
+Machine Learning Engineer,Basic,12,0.3
+Machine Learning Engineer,Bfsi,14,0.3
+Machine Learning Engineer,Bi,7,0.2
+Machine Learning Engineer,Bi Tools,2,0.0
+Machine Learning Engineer,Bidding,5,0.1
+Machine Learning Engineer,Big Data,36,0.9
+Machine Learning Engineer,Big Data Analytics,4,0.1
+Machine Learning Engineer,Big Data Technologies,5,0.1
+Machine Learning Engineer,Bigquery,19,0.5
+Machine Learning Engineer,Billing,11,0.3
+Machine Learning Engineer,Branding,2,0.0
+Machine Learning Engineer,Bricks,7,0.2
+Machine Learning Engineer,Budgeting,13,0.3
+Machine Learning Engineer,Business Analytics,6,0.1
+Machine Learning Engineer,Business Development,27,0.7
+Machine Learning Engineer,Business Intelligence Reporting,2,0.0
+Machine Learning Engineer,Business Operations,1,0.0
+Machine Learning Engineer,Business Rules,4,0.1
+Machine Learning Engineer,Business administration,6,0.1
+Machine Learning Engineer,Business analysis,17,0.4
+Machine Learning Engineer,Business intelligence,42,1.0
+Machine Learning Engineer,Business planning,10,0.2
+Machine Learning Engineer,Business process,10,0.2
+Machine Learning Engineer,Business solutions,12,0.3
+Machine Learning Engineer,Business strategy,21,0.5
+Machine Learning Engineer,Business transformation,10,0.2
+Machine Learning Engineer,C,81,2.0
+Machine Learning Engineer,C#,38,0.9
+Machine Learning Engineer,C++,229,5.7
+Machine Learning Engineer,CAD,21,0.5
+Machine Learning Engineer,CMS,7,0.2
+Machine Learning Engineer,CRM,29,0.7
+Machine Learning Engineer,Campaign management,4,0.1
+Machine Learning Engineer,Capital Market,4,0.1
+Machine Learning Engineer,Capital Markets,2,0.0
+Machine Learning Engineer,Career development,19,0.5
+Machine Learning Engineer,Cash flow,3,0.1
+Machine Learning Engineer,Cash management,2,0.0
+Machine Learning Engineer,Cassandra,3,0.1
+Machine Learning Engineer,Cd,37,0.9
+Machine Learning Engineer,Change management,28,0.7
+Machine Learning Engineer,Channel Sales,2,0.0
+Machine Learning Engineer,Chatbot,34,0.8
+Machine Learning Engineer,Ci/Cd,71,1.8
+Machine Learning Engineer,Claims,15,0.4
+Machine Learning Engineer,Client,2,0.0
+Machine Learning Engineer,Client management,2,0.0
+Machine Learning Engineer,Client servicing,1,0.0
+Machine Learning Engineer,Cloud,160,4.0
+Machine Learning Engineer,Cloud Platform,36,0.9
+Machine Learning Engineer,Cloud Platforms,24,0.6
+Machine Learning Engineer,Cloud Services,25,0.6
+Machine Learning Engineer,Cloud computing,63,1.6
+Machine Learning Engineer,Cloudera,3,0.1
+Machine Learning Engineer,Coaching,10,0.2
+Machine Learning Engineer,Coding,262,6.5
+Machine Learning Engineer,Cognos,2,0.0
+Machine Learning Engineer,Cold calling,10,0.2
+Machine Learning Engineer,Communication And Interpersonal Skills,1,0.0
+Machine Learning Engineer,Communication Skills,40,1.0
+Machine Learning Engineer,Competitive analysis,3,0.1
+Machine Learning Engineer,Compliance,79,2.0
+Machine Learning Engineer,Computer science,428,10.7
+Machine Learning Engineer,Computer vision,150,3.7
+Machine Learning Engineer,Configuration,2,0.0
+Machine Learning Engineer,Configuration management,22,0.5
+Machine Learning Engineer,Confluence,3,0.1
+Machine Learning Engineer,Construction,17,0.4
+Machine Learning Engineer,Consulting,112,2.8
+Machine Learning Engineer,Continuous Integration,55,1.4
+Machine Learning Engineer,Continuous improvement,72,1.8
+Machine Learning Engineer,Contract management,8,0.2
+Machine Learning Engineer,Coordination,2,0.0
+Machine Learning Engineer,Core,23,0.6
+Machine Learning Engineer,Core Java,4,0.1
+Machine Learning Engineer,Corporate,8,0.2
+Machine Learning Engineer,Corporate finance,4,0.1
+Machine Learning Engineer,Costing,6,0.1
+Machine Learning Engineer,Credit Risk,3,0.1
+Machine Learning Engineer,Css,56,1.4
+Machine Learning Engineer,Customer Relationship,3,0.1
+Machine Learning Engineer,Customer engagement,14,0.3
+Machine Learning Engineer,Customer experience,14,0.3
+Machine Learning Engineer,Customer satisfaction,11,0.3
+Machine Learning Engineer,Customer service,47,1.2
+Machine Learning Engineer,Customer support,35,0.9
+Machine Learning Engineer,Cyber Security,11,0.3
+Machine Learning Engineer,DBT,1,0.0
+Machine Learning Engineer,DNS,21,0.5
+Machine Learning Engineer,Data,84,2.1
+Machine Learning Engineer,Data Analysis,161,4.0
+Machine Learning Engineer,Data Architect,3,0.1
+Machine Learning Engineer,Data Architecture,16,0.4
+Machine Learning Engineer,Data Bricks,31,0.8
+Machine Learning Engineer,Data Build Tool,1,0.0
+Machine Learning Engineer,Data Cleansing,2,0.0
+Machine Learning Engineer,Data Engineering,62,1.5
+Machine Learning Engineer,Data Entry,2,0.0
+Machine Learning Engineer,Data Extraction,1,0.0
+Machine Learning Engineer,Data Flow,3,0.1
+Machine Learning Engineer,Data Governance,26,0.6
+Machine Learning Engineer,Data Integrity,15,0.4
+Machine Learning Engineer,Data Lake,2,0.0
+Machine Learning Engineer,Data Manipulation,5,0.1
+Machine Learning Engineer,Data Mapping,4,0.1
+Machine Learning Engineer,Data Pipeline,14,0.3
+Machine Learning Engineer,Data Pipelines,22,0.5
+Machine Learning Engineer,Data Privacy,23,0.6
+Machine Learning Engineer,Data Reporting,1,0.0
+Machine Learning Engineer,Data Science,188,4.7
+Machine Learning Engineer,Data Security,33,0.8
+Machine Learning Engineer,Data Services,6,0.1
+Machine Learning Engineer,Data Visualization,22,0.5
+Machine Learning Engineer,Data Warehouse,1,0.0
+Machine Learning Engineer,Data Warehousing,33,0.8
+Machine Learning Engineer,Data collection,36,0.9
+Machine Learning Engineer,Data management,71,1.8
+Machine Learning Engineer,Data migration,34,0.8
+Machine Learning Engineer,Data mining,43,1.1
+Machine Learning Engineer,Data modeling,91,2.3
+Machine Learning Engineer,Data processing,106,2.6
+Machine Learning Engineer,Data quality,78,1.9
+Machine Learning Engineer,Data structures,106,2.6
+Machine Learning Engineer,Data validation,10,0.2
+Machine Learning Engineer,Database,14,0.3
+Machine Learning Engineer,Database administration,4,0.1
+Machine Learning Engineer,Database design,25,0.6
+Machine Learning Engineer,Database management,3,0.1
+Machine Learning Engineer,Databricks,17,0.4
+Machine Learning Engineer,Databricks Engineer,3,0.1
+Machine Learning Engineer,Datafactory,2,0.0
+Machine Learning Engineer,Dataproc,2,0.0
+Machine Learning Engineer,Datastage,3,0.1
+Machine Learning Engineer,Dax,1,0.0
+Machine Learning Engineer,Db2,3,0.1
+Machine Learning Engineer,Dbms,9,0.2
+Machine Learning Engineer,Debugging,122,3.0
+Machine Learning Engineer,Deep Learning,242,6.0
+Machine Learning Engineer,Delta,1,0.0
+Machine Learning Engineer,Delta Lake,6,0.1
+Machine Learning Engineer,Demand Forecasting,4,0.1
+Machine Learning Engineer,Deployment,103,2.6
+Machine Learning Engineer,Design,30,0.7
+Machine Learning Engineer,Design development,10,0.2
+Machine Learning Engineer,Development,81,2.0
+Machine Learning Engineer,Devops,61,1.5
+Machine Learning Engineer,Diagnostics,17,0.4
+Machine Learning Engineer,Digital,14,0.3
+Machine Learning Engineer,Digital Marketing,28,0.7
+Machine Learning Engineer,Digital Transformation,7,0.2
+Machine Learning Engineer,Disaster recovery,9,0.2
+Machine Learning Engineer,Distribution system,62,1.5
+Machine Learning Engineer,Django,47,1.2
+Machine Learning Engineer,Docker,69,1.7
+Machine Learning Engineer,Documentation,6,0.1
+Machine Learning Engineer,Downstream,5,0.1
+Machine Learning Engineer,Due diligence,6,0.1
+Machine Learning Engineer,E-commerce,12,0.3
+Machine Learning Engineer,EDC,35,0.9
+Machine Learning Engineer,EDI,2,0.0
+Machine Learning Engineer,ERP,38,0.9
+Machine Learning Engineer,ETL,12,0.3
+Machine Learning Engineer,Electrical Engineering,14,0.3
+Machine Learning Engineer,Elt,2,0.0
+Machine Learning Engineer,Email marketing,8,0.2
+Machine Learning Engineer,Emerging Technologies,24,0.6
+Machine Learning Engineer,Emr,3,0.1
+Machine Learning Engineer,Engineering,75,1.9
+Machine Learning Engineer,Engineering Design,17,0.4
+Machine Learning Engineer,Engineering services,21,0.5
+Machine Learning Engineer,Enterprise applications,31,0.8
+Machine Learning Engineer,Enterprise architecture,12,0.3
+Machine Learning Engineer,Equity,9,0.2
+Machine Learning Engineer,Etl Pipelines,5,0.1
+Machine Learning Engineer,Excel,20,0.5
+Machine Learning Engineer,FMCG,2,0.0
+Machine Learning Engineer,Fabric,2,0.0
+Machine Learning Engineer,Factory,4,0.1
+Machine Learning Engineer,Fast Api,25,0.6
+Machine Learning Engineer,Finance,31,0.8
+Machine Learning Engineer,Financial Analysis,5,0.1
+Machine Learning Engineer,Financial Modelling,2,0.0
+Machine Learning Engineer,Financial Planning And Analysis,1,0.0
+Machine Learning Engineer,Financial planning,3,0.1
+Machine Learning Engineer,Financial reporting,7,0.2
+Machine Learning Engineer,Financial services,70,1.7
+Machine Learning Engineer,Financial statements,2,0.0
+Machine Learning Engineer,Fintech,3,0.1
+Machine Learning Engineer,Fixed income,4,0.1
+Machine Learning Engineer,Focus,56,1.4
+Machine Learning Engineer,Forecasting,44,1.1
+Machine Learning Engineer,French,8,0.2
+Machine Learning Engineer,Front end,75,1.9
+Machine Learning Engineer,Full Stack,21,0.5
+Machine Learning Engineer,Fullstack Development,13,0.3
+Machine Learning Engineer,Functional,2,0.0
+Machine Learning Engineer,Functional testing,6,0.1
+Machine Learning Engineer,GCP,233,5.8
+Machine Learning Engineer,GIS,7,0.2
+Machine Learning Engineer,GIT,89,2.2
+Machine Learning Engineer,Gaming,20,0.5
+Machine Learning Engineer,Gap analysis,4,0.1
+Machine Learning Engineer,Gcp Cloud,1,0.0
+Machine Learning Engineer,Gen,29,0.7
+Machine Learning Engineer,Gen AI,55,1.4
+Machine Learning Engineer,GenAI,18,0.4
+Machine Learning Engineer,Generation,18,0.4
+Machine Learning Engineer,Generative Ai,245,6.1
+Machine Learning Engineer,Genetics,8,0.2
+Machine Learning Engineer,Genrative Ai,20,0.5
+Machine Learning Engineer,Github,56,1.4
+Machine Learning Engineer,Glue,5,0.1
+Machine Learning Engineer,Google Analytics,6,0.1
+Machine Learning Engineer,Google Cloud Platforms,3,0.1
+Machine Learning Engineer,Google Sheets,1,0.0
+Machine Learning Engineer,Governance,2,0.0
+Machine Learning Engineer,Graphics,15,0.4
+Machine Learning Engineer,HIPAA,8,0.2
+Machine Learning Engineer,HP data protector,25,0.6
+Machine Learning Engineer,HR,12,0.3
+Machine Learning Engineer,HTML,43,1.1
+Machine Learning Engineer,HTTP,25,0.6
+Machine Learning Engineer,Hadoop,12,0.3
+Machine Learning Engineer,Health insurance,13,0.3
+Machine Learning Engineer,Healthcare,113,2.8
+Machine Learning Engineer,Hibernate,31,0.8
+Machine Learning Engineer,Hiring,6,0.1
+Machine Learning Engineer,Hive,27,0.7
+Machine Learning Engineer,Hospitality,8,0.2
+Machine Learning Engineer,Hrsd,4,0.1
+Machine Learning Engineer,Hypothesis Testing,8,0.2
+Machine Learning Engineer,ISO,15,0.4
+Machine Learning Engineer,IT services,29,0.7
+Machine Learning Engineer,ITSM,4,0.1
+Machine Learning Engineer,Image Processing,80,2.0
+Machine Learning Engineer,Incident management,22,0.5
+Machine Learning Engineer,Informatica,12,0.3
+Machine Learning Engineer,Information management,3,0.1
+Machine Learning Engineer,Information retrieval,17,0.4
+Machine Learning Engineer,Information security,20,0.5
+Machine Learning Engineer,Information technology,68,1.7
+Machine Learning Engineer,Infrastructure,56,1.4
+Machine Learning Engineer,Innovation,17,0.4
+Machine Learning Engineer,Instrumentation,20,0.5
+Machine Learning Engineer,Insurance,18,0.4
+Machine Learning Engineer,Integration,2,0.0
+Machine Learning Engineer,Integration testing,9,0.2
+Machine Learning Engineer,Intellectual property,16,0.4
+Machine Learning Engineer,Intelligence,190,4.7
+Machine Learning Engineer,Internal Audit,2,0.0
+Machine Learning Engineer,Internship,11,0.3
+Machine Learning Engineer,Interpersonal skills,38,0.9
+Machine Learning Engineer,Interviewing,11,0.3
+Machine Learning Engineer,Investment Banking,9,0.2
+Machine Learning Engineer,Investment management,26,0.6
+Machine Learning Engineer,Issue resolution,13,0.3
+Machine Learning Engineer,JIRA,30,0.7
+Machine Learning Engineer,JSON,29,0.7
+Machine Learning Engineer,Java,104,2.6
+Machine Learning Engineer,Javascript,187,4.7
+Machine Learning Engineer,Jenkins,18,0.4
+Machine Learning Engineer,Kafka,29,0.7
+Machine Learning Engineer,Kubernetes,102,2.5
+Machine Learning Engineer,LLM,176,4.4
+Machine Learning Engineer,Langchain,104,2.6
+Machine Learning Engineer,Langgraph,42,1.0
+Machine Learning Engineer,Languages,37,0.9
+Machine Learning Engineer,Large Language Model,45,1.1
+Machine Learning Engineer,Lead generation,12,0.3
+Machine Learning Engineer,Leadership,15,0.4
+Machine Learning Engineer,Legal,67,1.7
+Machine Learning Engineer,Legal compliance,5,0.1
+Machine Learning Engineer,Life Insurance,4,0.1
+Machine Learning Engineer,Life sciences,14,0.3
+Machine Learning Engineer,Linux,111,2.8
+Machine Learning Engineer,Loans,2,0.0
+Machine Learning Engineer,Logistic regression,8,0.2
+Machine Learning Engineer,Logistics,8,0.2
+Machine Learning Engineer,MATLAB,39,1.0
+Machine Learning Engineer,MDM,2,0.0
+Machine Learning Engineer,MIS,12,0.3
+Machine Learning Engineer,MIS Reporting,1,0.0
+Machine Learning Engineer,MS Office,11,0.3
+Machine Learning Engineer,MVC,4,0.1
+Machine Learning Engineer,Machine,169,4.2
+Machine Learning Engineer,Machine Learning,1648,41.2
+Machine Learning Engineer,Machine Learning Algorithms,30,0.7
+Machine Learning Engineer,Macros,2,0.0
+Machine Learning Engineer,Managed services,8,0.2
+Machine Learning Engineer,Management,97,2.4
+Machine Learning Engineer,Management Skills,3,0.1
+Machine Learning Engineer,Management consulting,10,0.2
+Machine Learning Engineer,Management systems,3,0.1
+Machine Learning Engineer,Manager Internal Audit,2,0.0
+Machine Learning Engineer,Manager Quality Assurance,48,1.2
+Machine Learning Engineer,Manager Quality Control,8,0.2
+Machine Learning Engineer,Manager Technology,122,3.0
+Machine Learning Engineer,Manual Testing,13,0.3
+Machine Learning Engineer,Market Data,3,0.1
+Machine Learning Engineer,Market intelligence,7,0.2
+Machine Learning Engineer,Market research,19,0.5
+Machine Learning Engineer,Market risk,2,0.0
+Machine Learning Engineer,Marketing,8,0.2
+Machine Learning Engineer,Marketing Analytics,2,0.0
+Machine Learning Engineer,Master Data Management,5,0.1
+Machine Learning Engineer,Mathematics,25,0.6
+Machine Learning Engineer,Maven,14,0.3
+Machine Learning Engineer,Media,6,0.1
+Machine Learning Engineer,Medical insurance,28,0.7
+Machine Learning Engineer,Mentor,27,0.7
+Machine Learning Engineer,Metadata,26,0.6
+Machine Learning Engineer,Microservices,42,1.0
+Machine Learning Engineer,Microsoft,79,2.0
+Machine Learning Engineer,Microsoft Azure,150,3.7
+Machine Learning Engineer,Microsoft Dynamics,1,0.0
+Machine Learning Engineer,Microsoft Fabric,5,0.1
+Machine Learning Engineer,Middleware,10,0.2
+Machine Learning Engineer,Mining,6,0.1
+Machine Learning Engineer,Ml Engineer,22,0.5
+Machine Learning Engineer,Mlops,63,1.6
+Machine Learning Engineer,Model Development,24,0.6
+Machine Learning Engineer,Modeling,23,0.6
+Machine Learning Engineer,MongoDB,43,1.1
+Machine Learning Engineer,Monitoring,166,4.1
+Machine Learning Engineer,NLP,31,0.8
+Machine Learning Engineer,Natural Language Processing,355,8.9
+Machine Learning Engineer,Network security,12,0.3
+Machine Learning Engineer,Networking,130,3.2
+Machine Learning Engineer,Neural Networks,111,2.8
+Machine Learning Engineer,New Business,2,0.0
+Machine Learning Engineer,NoSQL,46,1.1
+Machine Learning Engineer,Node.Js,23,0.6
+Machine Learning Engineer,Numpy,49,1.2
+Machine Learning Engineer,OLAP,6,0.1
+Machine Learning Engineer,Oozie,1,0.0
+Machine Learning Engineer,Open source,112,2.8
+Machine Learning Engineer,Opencv,18,0.4
+Machine Learning Engineer,Operating Systems,5,0.1
+Machine Learning Engineer,Operational Support,2,0.0
+Machine Learning Engineer,Operational excellence,21,0.5
+Machine Learning Engineer,Operations,99,2.5
+Machine Learning Engineer,Operations Management,3,0.1
+Machine Learning Engineer,Operations research,10,0.2
+Machine Learning Engineer,Oracle,42,1.0
+Machine Learning Engineer,Orchestration,87,2.2
+Machine Learning Engineer,Order management,1,0.0
+Machine Learning Engineer,Outbound,19,0.5
+Machine Learning Engineer,Outsourcing,3,0.1
+Machine Learning Engineer,PDF,17,0.4
+Machine Learning Engineer,PHP,17,0.4
+Machine Learning Engineer,PLM,3,0.1
+Machine Learning Engineer,PLSQL,8,0.2
+Machine Learning Engineer,PMP,12,0.3
+Machine Learning Engineer,PPC,4,0.1
+Machine Learning Engineer,Packaging,31,0.8
+Machine Learning Engineer,Pandas,13,0.3
+Machine Learning Engineer,Payments,1,0.0
+Machine Learning Engineer,Payroll,9,0.2
+Machine Learning Engineer,Performance management,9,0.2
+Machine Learning Engineer,Performance optimization,15,0.4
+Machine Learning Engineer,Performance testing,27,0.7
+Machine Learning Engineer,Performance tuning,61,1.5
+Machine Learning Engineer,Perl,15,0.4
+Machine Learning Engineer,Pharma,11,0.3
+Machine Learning Engineer,Pharmaceutical,4,0.1
+Machine Learning Engineer,Photoshop,9,0.2
+Machine Learning Engineer,Pipeline,7,0.2
+Machine Learning Engineer,Plc,16,0.4
+Machine Learning Engineer,Portfolio management,7,0.2
+Machine Learning Engineer,Postgresql,89,2.2
+Machine Learning Engineer,Power BI,64,1.6
+Machine Learning Engineer,Powerpoint,1,0.0
+Machine Learning Engineer,Powershell,10,0.2
+Machine Learning Engineer,Predictive,4,0.1
+Machine Learning Engineer,Predictive Analytics,19,0.5
+Machine Learning Engineer,Predictive Modeling,33,0.8
+Machine Learning Engineer,Presales,43,1.1
+Machine Learning Engineer,Presentation Skills,9,0.2
+Machine Learning Engineer,Problem Solving,31,0.8
+Machine Learning Engineer,Process,23,0.6
+Machine Learning Engineer,Process automation,31,0.8
+Machine Learning Engineer,Process design,7,0.2
+Machine Learning Engineer,Process documentation,1,0.0
+Machine Learning Engineer,Process improvement,18,0.4
+Machine Learning Engineer,Process optimization,3,0.1
+Machine Learning Engineer,Processing,14,0.3
+Machine Learning Engineer,Procurement,30,0.7
+Machine Learning Engineer,Product Life Cycle,4,0.1
+Machine Learning Engineer,Product Strategy,6,0.1
+Machine Learning Engineer,Product design,35,0.9
+Machine Learning Engineer,Product engineering,50,1.2
+Machine Learning Engineer,Product management,82,2.0
+Machine Learning Engineer,Production,13,0.3
+Machine Learning Engineer,Production support,17,0.4
+Machine Learning Engineer,Program,9,0.2
+Machine Learning Engineer,Program Management,8,0.2
+Machine Learning Engineer,Programming,91,2.3
+Machine Learning Engineer,Project,6,0.1
+Machine Learning Engineer,Project delivery,14,0.3
+Machine Learning Engineer,Project documentation,30,0.7
+Machine Learning Engineer,Project management,140,3.5
+Machine Learning Engineer,Project planning,11,0.3
+Machine Learning Engineer,Prompt Engineering,28,0.7
+Machine Learning Engineer,Prototype,40,1.0
+Machine Learning Engineer,Publishing,36,0.9
+Machine Learning Engineer,Pyspark,64,1.6
+Machine Learning Engineer,Python,956,23.9
+Machine Learning Engineer,Python Development,29,0.7
+Machine Learning Engineer,Pytorch,85,2.1
+Machine Learning Engineer,QA,13,0.3
+Machine Learning Engineer,Quality,2,0.0
+Machine Learning Engineer,Quality Assurance,2,0.0
+Machine Learning Engineer,Quality Control,3,0.1
+Machine Learning Engineer,Quality standards,6,0.1
+Machine Learning Engineer,Query,4,0.1
+Machine Learning Engineer,Query Optimization,5,0.1
+Machine Learning Engineer,R,10,0.2
+Machine Learning Engineer,RAG,63,1.6
+Machine Learning Engineer,RCA,9,0.2
+Machine Learning Engineer,RDBMS,20,0.5
+Machine Learning Engineer,RFP,8,0.2
+Machine Learning Engineer,React,19,0.5
+Machine Learning Engineer,React.Js,37,0.9
+Machine Learning Engineer,Reconciliation,22,0.5
+Machine Learning Engineer,Recruitment,48,1.2
+Machine Learning Engineer,Regression,4,0.1
+Machine Learning Engineer,Regression Testing,10,0.2
+Machine Learning Engineer,Regulatory Compliance,17,0.4
+Machine Learning Engineer,Regulatory Reporting,1,0.0
+Machine Learning Engineer,Reinsurance,1,0.0
+Machine Learning Engineer,Relationship building,14,0.3
+Machine Learning Engineer,Relationship management,11,0.3
+Machine Learning Engineer,Release management,9,0.2
+Machine Learning Engineer,Remediation,6,0.1
+Machine Learning Engineer,Report generation,1,0.0
+Machine Learning Engineer,Report writing,2,0.0
+Machine Learning Engineer,Reporting,5,0.1
+Machine Learning Engineer,Requirement Gathering,1,0.0
+Machine Learning Engineer,Research,67,1.7
+Machine Learning Engineer,Research Analysis,3,0.1
+Machine Learning Engineer,Resource allocation,1,0.0
+Machine Learning Engineer,Resource management,9,0.2
+Machine Learning Engineer,Rest,24,0.6
+Machine Learning Engineer,Restful,11,0.3
+Machine Learning Engineer,Retail,11,0.3
+Machine Learning Engineer,Retrieval Augmented Generation,80,2.0
+Machine Learning Engineer,Risk Modeling,7,0.2
+Machine Learning Engineer,Risk assessment,10,0.2
+Machine Learning Engineer,Risk management,41,1.0
+Machine Learning Engineer,Robotics,26,0.6
+Machine Learning Engineer,Root cause analysis,9,0.2
+Machine Learning Engineer,Rpa,9,0.2
+Machine Learning Engineer,S3,12,0.3
+Machine Learning Engineer,SAAS,23,0.6
+Machine Learning Engineer,SAN,20,0.5
+Machine Learning Engineer,SAP,48,1.2
+Machine Learning Engineer,SAS,20,0.5
+Machine Learning Engineer,SCALA,42,1.0
+Machine Learning Engineer,SCM,2,0.0
+Machine Learning Engineer,SDK,12,0.3
+Machine Learning Engineer,SDLC,20,0.5
+Machine Learning Engineer,SEM,1,0.0
+Machine Learning Engineer,SEO,10,0.2
+Machine Learning Engineer,SMS,10,0.2
+Machine Learning Engineer,SOA,5,0.1
+Machine Learning Engineer,SOC,24,0.6
+Machine Learning Engineer,SPSS,1,0.0
+Machine Learning Engineer,SQL,385,9.6
+Machine Learning Engineer,SQL queries,4,0.1
+Machine Learning Engineer,SR,7,0.2
+Machine Learning Engineer,SSIS,11,0.3
+Machine Learning Engineer,SSRS,11,0.3
+Machine Learning Engineer,Sales,86,2.1
+Machine Learning Engineer,Sales operations,8,0.2
+Machine Learning Engineer,Sales process,14,0.3
+Machine Learning Engineer,Salesforce,8,0.2
+Machine Learning Engineer,Sap Hana,3,0.1
+Machine Learning Engineer,Scalability,23,0.6
+Machine Learning Engineer,Scheduling,33,0.8
+Machine Learning Engineer,Schema,19,0.5
+Machine Learning Engineer,Science,20,0.5
+Machine Learning Engineer,Scikit-Learn,46,1.1
+Machine Learning Engineer,Scripting,5,0.1
+Machine Learning Engineer,Scrum,34,0.8
+Machine Learning Engineer,Selection process,24,0.6
+Machine Learning Engineer,Selenium,36,0.9
+Machine Learning Engineer,Semiconductor,21,0.5
+Machine Learning Engineer,Senior,33,0.8
+Machine Learning Engineer,Senior Analyst,10,0.2
+Machine Learning Engineer,Senior Executive,1,0.0
+Machine Learning Engineer,Senior management,1,0.0
+Machine Learning Engineer,Server,2,0.0
+Machine Learning Engineer,Service management,6,0.1
+Machine Learning Engineer,Servicenow,5,0.1
+Machine Learning Engineer,Shaping,54,1.3
+Machine Learning Engineer,Sharepoint,7,0.2
+Machine Learning Engineer,Shell scripting,20,0.5
+Machine Learning Engineer,Simulation,54,1.3
+Machine Learning Engineer,Six Sigma,4,0.1
+Machine Learning Engineer,Snowflake,20,0.5
+Machine Learning Engineer,Social media,29,0.7
+Machine Learning Engineer,Software,36,0.9
+Machine Learning Engineer,Software Development,54,1.3
+Machine Learning Engineer,Software Engineer,14,0.3
+Machine Learning Engineer,Software Engineering,27,0.7
+Machine Learning Engineer,Software Testing,30,0.7
+Machine Learning Engineer,Software design,43,1.1
+Machine Learning Engineer,Software development life cycle,15,0.4
+Machine Learning Engineer,Solution architecture,17,0.4
+Machine Learning Engineer,Solution design,4,0.1
+Machine Learning Engineer,Spark,34,0.8
+Machine Learning Engineer,Spring Boot,28,0.7
+Machine Learning Engineer,Ssas,2,0.0
+Machine Learning Engineer,Staffing,10,0.2
+Machine Learning Engineer,Stakeholder Engagement,4,0.1
+Machine Learning Engineer,Stakeholder management,54,1.3
+Machine Learning Engineer,Statistical Modeling,22,0.5
+Machine Learning Engineer,Statistical analysis,7,0.2
+Machine Learning Engineer,Statistics,23,0.6
+Machine Learning Engineer,Stored procedures,14,0.3
+Machine Learning Engineer,Strategic planning,10,0.2
+Machine Learning Engineer,Strong Analytical Skills,3,0.1
+Machine Learning Engineer,Subject Matter Expert,9,0.2
+Machine Learning Engineer,Supply chain,33,0.8
+Machine Learning Engineer,Supply chain management,4,0.1
+Machine Learning Engineer,System architecture,23,0.6
+Machine Learning Engineer,System design,119,3.0
+Machine Learning Engineer,System integration,32,0.8
+Machine Learning Engineer,System testing,7,0.2
+Machine Learning Engineer,T-SQL,4,0.1
+Machine Learning Engineer,TDD,19,0.5
+Machine Learning Engineer,TDS,4,0.1
+Machine Learning Engineer,Tableau,14,0.3
+Machine Learning Engineer,Talent acquisition,15,0.4
+Machine Learning Engineer,Tally,5,0.1
+Machine Learning Engineer,Taxation,13,0.3
+Machine Learning Engineer,Teaching,17,0.4
+Machine Learning Engineer,Team Management,26,0.6
+Machine Learning Engineer,Technical,10,0.2
+Machine Learning Engineer,Technical Architecture,7,0.2
+Machine Learning Engineer,Technical Documentation,2,0.0
+Machine Learning Engineer,Technical Lead,17,0.4
+Machine Learning Engineer,Technical analysis,2,0.0
+Machine Learning Engineer,Technical leadership,38,0.9
+Machine Learning Engineer,Technical support,21,0.5
+Machine Learning Engineer,Technical writing,5,0.1
+Machine Learning Engineer,Techno functional,2,0.0
+Machine Learning Engineer,Technology,2,0.0
+Machine Learning Engineer,Technology solutions,2,0.0
+Machine Learning Engineer,Telecom,25,0.6
+Machine Learning Engineer,Tensorflow,146,3.6
+Machine Learning Engineer,Teradata,3,0.1
+Machine Learning Engineer,Terraform,27,0.7
+Machine Learning Engineer,Test cases,26,0.6
+Machine Learning Engineer,Test management,3,0.1
+Machine Learning Engineer,Test planning,6,0.1
+Machine Learning Engineer,Test scenarios,1,0.0
+Machine Learning Engineer,Test scripts,10,0.2
+Machine Learning Engineer,Testing,14,0.3
+Machine Learning Engineer,Testing tools,14,0.3
+Machine Learning Engineer,Ticketing,5,0.1
+Machine Learning Engineer,Time Series Analysis,7,0.2
+Machine Learning Engineer,Time management,21,0.5
+Machine Learning Engineer,Tools,7,0.2
+Machine Learning Engineer,Trade,5,0.1
+Machine Learning Engineer,Trade finance,1,0.0
+Machine Learning Engineer,Training,168,4.2
+Machine Learning Engineer,Transcription,41,1.0
+Machine Learning Engineer,Transformation,7,0.2
+Machine Learning Engineer,Translation,16,0.4
+Machine Learning Engineer,Troubleshooting,115,2.9
+Machine Learning Engineer,UAT,2,0.0
+Machine Learning Engineer,UML,2,0.0
+Machine Learning Engineer,UPS,1,0.0
+Machine Learning Engineer,US Healthcare,1,0.0
+Machine Learning Engineer,Underwriting,14,0.3
+Machine Learning Engineer,Unit testing,38,0.9
+Machine Learning Engineer,Unix,38,0.9
+Machine Learning Engineer,Usage,187,4.7
+Machine Learning Engineer,Use Cases,16,0.4
+Machine Learning Engineer,User Experience,7,0.2
+Machine Learning Engineer,User Stories,3,0.1
+Machine Learning Engineer,User acceptance testing,2,0.0
+Machine Learning Engineer,Ux,7,0.2
+Machine Learning Engineer,Vendor Management,2,0.0
+Machine Learning Engineer,Version control,72,1.8
+Machine Learning Engineer,Vertex,10,0.2
+Machine Learning Engineer,Visio,2,0.0
+Machine Learning Engineer,Warehouse,1,0.0
+Machine Learning Engineer,Wealth management,7,0.2
+Machine Learning Engineer,Web development,20,0.5
+Machine Learning Engineer,Web services,11,0.3
+Machine Learning Engineer,Web technologies,20,0.5
+Machine Learning Engineer,Wellness,18,0.4
+Machine Learning Engineer,Windows,28,0.7
+Machine Learning Engineer,Workday,1,0.0
+Machine Learning Engineer,Workflow,80,2.0
+Machine Learning Engineer,Writing,6,0.1
+Machine Learning Engineer,XML,17,0.4
+Machine Learning Engineer,jQuery,25,0.6
