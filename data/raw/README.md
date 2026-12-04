@@ -1,1 +1,0 @@
-Raw job data folder 
